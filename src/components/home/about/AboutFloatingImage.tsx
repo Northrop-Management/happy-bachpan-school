@@ -1,0 +1,47 @@
+"use client";
+
+import Image from "next/image";
+import { motion, useReducedMotion } from "motion/react";
+import type { AboutImage } from "@/types/home";
+import { cn } from "@/lib/utils";
+
+export function AboutFloatingImage({
+  image,
+  position,
+  animation,
+  finalRotate,
+}: {
+  image: AboutImage;
+  position: "left" | "right";
+  animation: { x: number; y: number; scale: number; rotate: number };
+  finalRotate: number;
+}) {
+  const reduce = useReducedMotion();
+  const delay = position === "left" ? 0.2 : 0.35;
+
+  return (
+    <motion.div
+      className={cn(
+        "absolute z-20 overflow-hidden bg-white ring-[6px] ring-white shadow-[0_12px_28px_rgba(16,45,80,0.16)]",
+        position === "left"
+          ? "bottom-[10px] left-0 h-[105px] w-[38%] rounded-[24%_18%_28%_18%] sm:bottom-[18px] sm:h-[145px] sm:w-[35%] md:h-[190px] md:w-[34%]"
+          : "right-0 bottom-[0] h-[105px] w-[46%] rounded-[22%_25%_20%_25%] sm:bottom-[10px] sm:h-[145px] sm:w-[48%] md:h-[190px] md:w-[47%]",
+      )}
+      initial={reduce ? false : { ...animation, opacity: 0 }}
+      whileInView={{ opacity: 1, y: 0, scale: 1, rotate: finalRotate }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.65, delay, ease: [0.22, 1, 0.36, 1] }}
+      whileHover={reduce ? undefined : { y: -5, rotate: 0, scale: 1.015 }}
+    >
+      <div className="relative h-full w-full">
+        <Image
+          src={image.src}
+          alt={image.alt}
+          fill
+          sizes={position === "left" ? "220px" : "260px"}
+          className="object-cover"
+        />
+      </div>
+    </motion.div>
+  );
+}

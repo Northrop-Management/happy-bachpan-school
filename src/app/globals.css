@@ -1,26 +1,112 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --hb-primary: #159447;
+  --hb-deep: #104c32;
+  --hb-sun: #ffd52e;
+  --hb-cream: #fffdf5;
+  --hb-navy: #102d50;
+  --hb-mint: #e9f7ee;
+  --hb-butter: #fff4d1;
+  --hb-pink: #e94b91;
+  --hb-sky: #eaf4ff;
+  --hb-lilac: #f0ebff;
+  --hb-blush: #fde8f1;
+  --hb-body: #52635a;
+  --hb-white: #ffffff;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--hb-primary);
+  --color-deep: var(--hb-deep);
+  --color-sun: var(--hb-sun);
+  --color-cream: var(--hb-cream);
+  --color-navy: var(--hb-navy);
+  --color-mint: var(--hb-mint);
+  --color-butter: var(--hb-butter);
+  --color-pink: var(--hb-pink);
+  --color-sky: var(--hb-sky);
+  --color-lilac: var(--hb-lilac);
+  --color-blush: var(--hb-blush);
+  --color-body: var(--hb-body);
+  --font-sans: var(--font-nunito), "Nunito Sans", sans-serif;
+  --font-heading: var(--font-fredoka), Fredoka, sans-serif;
+  --shadow-card: 0 12px 40px rgb(16 45 80 / 0.08);
+  --shadow-soft: 0 8px 24px rgb(16 45 80 / 0.06);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--hb-cream);
+  color: var(--hb-body);
+  font-family: var(--font-nunito), "Nunito Sans", sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--hb-sun);
+  color: var(--hb-navy);
+}
+
+:focus-visible {
+  outline: 2px solid var(--hb-primary);
+  outline-offset: 3px;
+}
+
+@keyframes rise-in {
+  from {
+    transform: translateY(12px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes about-flight-dash {
+  to {
+    stroke-dashoffset: -34;
+  }
+}
+
+.about-flight-path {
+  animation: about-flight-dash 5.5s linear infinite;
+}
+
+.animate-rise {
+  animation: rise-in 0.6s ease-out both;
+}
+
+.animate-float {
+  animation: float-y 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-rise,
+  .animate-float,
+  .about-flight-path {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
 }

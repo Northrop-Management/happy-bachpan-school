@@ -1,0 +1,10 @@
+import type { MetadataRoute } from "next";
+import { siteConfig } from "@/config/site";
+
+export default function robots(): MetadataRoute.Robots {
+  const origin = siteConfig.url ?? "http://localhost:3000";
+  return {
+    rules: { userAgent: "*", allow: "/" },
+    sitemap: new URL("/sitemap.xml", origin).toString(),
+  };
+}
