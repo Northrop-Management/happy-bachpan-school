@@ -7,6 +7,9 @@ import { PhotoSlot } from "@/components/shared/PhotoSlot";
 import { Modal } from "@/components/ui/Modal";
 import { cn, surfaceTone } from "@/lib/utils";
 
+const approvedItems = galleryItems.filter((item) => item.status === "approved");
+const previewItems = approvedItems.length > 0 ? approvedItems.slice(0, 5) : galleryItems.slice(0, 5);
+
 function GalleryTile({ item, detailed }: { item: GalleryItem; detailed: boolean }) {
   return (
     <>
@@ -25,14 +28,14 @@ function GalleryTile({ item, detailed }: { item: GalleryItem; detailed: boolean 
 
 export function GalleryGrid({ detailed = false }: { detailed?: boolean }) {
   const [activeId, setActiveId] = useState<string | null>(null);
-  const active = galleryItems.find((item) => item.id === activeId);
+  const active = previewItems.find((item) => item.id === activeId);
 
   return (
     <>
-      <ul className="grid grid-cols-2 gap-3 md:grid-cols-4 md:grid-rows-2">
-        {galleryItems.map((item) => (
-          <li key={item.id} id={item.id} className={cn("scroll-mt-32", item.featured && "col-span-2 row-span-2")}>
-            {item.image ? (
+      {previewItems.length > 0 ? (
+        <ul className="grid grid-cols-2 gap-3 md:grid-cols-4 md:grid-rows-2">
+          {previewItems.map((item) => (
+            <li key={item.id} id={item.id} className={cn("scroll-mt-32", item.featured && "col-span-2 row-span-2")}>
               <button
                 type="button"
                 className={cn("group h-full w-full overflow-hidden text-left shadow-soft", surfaceTone[item.tone], "rounded-[1.5rem]")}
@@ -40,14 +43,14 @@ export function GalleryGrid({ detailed = false }: { detailed?: boolean }) {
               >
                 <GalleryTile item={item} detailed={detailed} />
               </button>
-            ) : (
-              <div className={cn("h-full overflow-hidden text-left shadow-soft", surfaceTone[item.tone], "rounded-[1.5rem]")}>
-                <GalleryTile item={item} detailed={detailed} />
-              </div>
-            )}
-          </li>
-        ))}
-      </ul>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p role="status" className="text-center text-body">
+          Gallery images will appear here once they are available.
+        </p>
+      )}
       <Modal open={Boolean(active)} title={active?.title ?? "Gallery"} onClose={() => setActiveId(null)}>
         {active ? (
           <div>

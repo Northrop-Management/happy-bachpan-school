@@ -65,6 +65,7 @@ export interface Facility {
   title: string;
   description: string;
   icon: IconName;
+  iconImage?: string;
 }
 
 export interface ServiceOffering {
@@ -80,14 +81,25 @@ export interface ServiceOffering {
   imageAlt: string;
 }
 
+export type GalleryCategoryId = "classroom" | "celebrations" | "school-life" | "school-spaces";
+
+export interface GalleryCategory {
+  id: GalleryCategoryId;
+  label: string;
+}
+
 export interface GalleryItem {
   id: string;
   title: string;
   caption: string;
+  category: GalleryCategoryId;
+  status: "illustration" | "approved";
   tone: SurfaceTone;
   scene: SceneId;
   image: string;
   imageAlt: string;
+  width: number;
+  height: number;
   featured?: boolean;
 }
 

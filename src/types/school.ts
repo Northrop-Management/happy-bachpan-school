@@ -42,6 +42,8 @@ export interface SchoolInfo {
   tagline: string;
   phoneDisplay: string;
   phoneTel: string;
+  email?: string;
+  hours?: string;
   address: SchoolAddress;
   mapsUrl: string;
 }

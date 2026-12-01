@@ -1,25 +1,30 @@
 import type { Metadata } from "next";
-import { aboutContent } from "@/data/home/about";
 import { seo } from "@/data/seo";
 import { pageMetadata } from "@/lib/seo";
-import { sectionSpacing } from "@/lib/utils";
-import { PageHeader } from "@/components/layout/PageHeader";
-import { Container } from "@/components/shared/Container";
-import { AboutCollage } from "@/components/home/about/AboutImageCollage";
-import { AboutContent } from "@/components/home/about/AboutContent";
+import { AboutHero } from "@/components/about/AboutHero";
+import { WhoWeAre } from "@/components/about/WhoWeAre";
+import { VisionMission } from "@/components/about/VisionMission";
+import { CoreValues } from "@/components/about/CoreValues";
+import { HolisticDevelopment } from "@/components/about/HolisticDevelopment";
+import { LearningApproach } from "@/components/about/LearningApproach";
+import { ParentPartnership } from "@/components/about/ParentPartnership";
+import { MeetOurTeam } from "@/components/about/MeetOurTeam";
+import { CTASection } from "@/components/home/cta/CTASection";
 
 export const metadata: Metadata = pageMetadata(seo.about.title, seo.about.description, "/about");
 
 export default function AboutPage() {
   return (
     <>
-      <PageHeader eyebrow={aboutContent.badge} title={aboutContent.title} description={aboutContent.summary} />
-      <section className={sectionSpacing}>
-        <Container className="grid items-center gap-10 lg:grid-cols-2">
-          <AboutCollage />
-          <AboutContent extended showHeading={false} />
-        </Container>
-      </section>
+      <AboutHero />
+      <WhoWeAre />
+      <VisionMission />
+      <CoreValues />
+      <HolisticDevelopment />
+      <LearningApproach />
+      <ParentPartnership />
+      <MeetOurTeam />
+      <CTASection />
     </>
   );
 }

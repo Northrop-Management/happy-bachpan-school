@@ -31,14 +31,14 @@ export const seo = {
       "Air-conditioned classrooms, CCTV, activity spaces, and a hygienic environment at Happy Bachpan School, Palam, New Delhi.",
   },
   gallery: {
-    title: "Gallery",
+    title: "School Gallery",
     description:
-      "Celebrations and classroom moments at Happy Bachpan School. Approved photographs will be added as the school shares them.",
+      "Browse classroom, play, celebration and school-space imagery from the Happy Bachpan School website in Palam, New Delhi.",
   },
   contact: {
-    title: "Admission Enquiry",
+    title: "Contact Us",
     description:
-      "Enquire for admission at Happy Bachpan School, Raj Nagar, Palam, New Delhi. Call 9999331064 or use the enquiry form.",
+      "Contact Happy Bachpan School in Raj Nagar, Palam, New Delhi, to ask about programs, admissions or school visits.",
   },
   privacy: {
     title: "Privacy Policy",

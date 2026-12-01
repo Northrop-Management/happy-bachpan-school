@@ -1,0 +1,50 @@
+import Image from "next/image";
+import { aboutPageHero } from "@/data/about/hero";
+
+export function AboutHero() {
+  return (
+    <section
+      className="relative isolate flex min-h-[calc(100svh-6.5rem)] items-center justify-center overflow-hidden bg-cream px-4 py-12 sm:px-6 lg:min-h-[calc(100svh-7rem)] lg:px-8"
+      aria-labelledby="about-page-heading"
+    >
+      {aboutPageHero.backgroundImage ? (
+        <Image
+          src={aboutPageHero.backgroundImage}
+          alt={aboutPageHero.backgroundImageAlt}
+          fill
+          priority
+          sizes="100vw"
+          className="absolute inset-0 -z-20 object-cover"
+        />
+      ) : null}
+      <div className="absolute inset-0 -z-10 bg-cream/35" aria-hidden />
+
+      <div className="relative mx-auto flex w-full max-w-[1240px] flex-col items-center text-center">
+        <div className="relative inline-flex min-h-12 items-center rounded-full border border-primary/70 bg-white/80 px-6 py-2 font-heading text-sm font-semibold tracking-[0.08em] text-deep shadow-sm sm:text-base">
+          <span>{aboutPageHero.badge}</span>
+          <svg className="absolute -left-7 top-1/2 h-10 w-6 -translate-y-1/2 text-sun sm:-left-9 sm:w-8" viewBox="0 0 32 48" fill="none" aria-hidden>
+            <path d="M25 8L16 17M28 24H15M24 40L15 31" stroke="currentColor" strokeWidth="5" strokeLinecap="round" />
+          </svg>
+          <svg className="absolute -right-7 top-1/2 h-10 w-6 -translate-y-1/2 text-sun sm:-right-9 sm:w-8" viewBox="0 0 32 48" fill="none" aria-hidden>
+            <path d="M7 8L16 17M4 24H17M8 40L17 31" stroke="currentColor" strokeWidth="5" strokeLinecap="round" />
+          </svg>
+        </div>
+
+        <h1
+          id="about-page-heading"
+          className="mt-7 max-w-[1160px] font-heading text-[2.4rem] leading-[1.08] font-bold text-navy sm:text-5xl md:text-6xl lg:text-[4.5rem] xl:text-[5.25rem]"
+        >
+          <span className="block">{aboutPageHero.titleLead}</span>
+          <span className="relative isolate mt-2 inline-block px-3 py-1 text-deep">
+            <span className="absolute inset-x-0 top-[12%] -z-10 h-[82%] -rotate-1 rounded-[42%_12%_36%_18%] bg-sun" aria-hidden />
+            {aboutPageHero.titleEmphasis}
+          </span>
+        </h1>
+
+        <svg className="mt-3 h-8 w-40 text-primary sm:w-56" viewBox="0 0 220 32" fill="none" aria-hidden>
+          <path d="M9 22C59 3 154 4 211 21" stroke="currentColor" strokeWidth="8" strokeLinecap="round" />
+        </svg>
+      </div>
+    </section>
+  );
+}

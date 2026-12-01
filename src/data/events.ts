@@ -17,7 +17,7 @@ export const events: SchoolEvent[] = [
     href: "/gallery#dussehra",
     scene: "festival",
     tone: "butter",
-    image: "",
+    image: "/images/hero/Colorful School Dussehra Celebration (1).png",
     imageAlt: "Dussehra celebration",
   },
   {
@@ -29,7 +29,7 @@ export const events: SchoolEvent[] = [
     href: "/gallery#childrens-day",
     scene: "celebration",
     tone: "blush",
-    image: "",
+    image: "/images/hero/Happy Bachpan Children’s Day Celebration.png",
     imageAlt: "Children's Day",
   },
   {
@@ -41,7 +41,7 @@ export const events: SchoolEvent[] = [
     href: "/gallery#christmas",
     scene: "celebration",
     tone: "mint",
-    image: "",
+    image: "/images/hero/Joyful Christmas School Celebration.png",
     imageAlt: "Christmas celebration",
   },
 ];

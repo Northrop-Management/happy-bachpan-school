@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getProgram, programs } from "@/data/programs";
+import { getProgramPageData } from "@/data/programs/index";
 import { pageMetadata } from "@/lib/seo";
 import { sectionSpacing } from "@/lib/utils";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Container } from "@/components/shared/Container";
 import { Button } from "@/components/ui/Button";
 import { PhotoSlot } from "@/components/shared/PhotoSlot";
+import { ProgramContentPage } from "@/components/programs/ProgramContentPage";
 
 export function generateStaticParams() {
   return programs.map((program) => ({ slug: program.slug }));
@@ -16,6 +18,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const program = getProgram(slug);
   if (!program) return {};
+  const programPageData = getProgramPageData(program.slug);
+  if (programPageData) {
+    return {
+      ...pageMetadata(
+        programPageData.seo.title,
+        programPageData.seo.description,
+        `/programs/${program.slug}`,
+      ),
+      title: { absolute: programPageData.seo.title },
+    };
+  }
   return pageMetadata(program.name, program.description, `/programs/${program.slug}`);
 }
 
@@ -23,6 +36,9 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const program = getProgram(slug);
   if (!program) notFound();
+
+  const programPageData = getProgramPageData(program.slug);
+  if (programPageData) return <ProgramContentPage data={programPageData} />;
 
   return (
     <>
