@@ -1,10 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { school } from "@/data/school";
 import { enquiryOptions } from "@/data/home/contact";
+import { dayCareOptions } from "@/data/day-care/care-options";
+import { tuitionPrograms } from "@/data/tuition/programs";
 import { enquirySchema, type EnquiryValues } from "@/lib/enquiry";
 
 const fields: Array<{ name: keyof EnquiryValues; label: string; autoComplete: string }> = [
@@ -18,11 +20,39 @@ export function EnquiryForm() {
   const {
     register,
     handleSubmit,
+    setValue,
     formState: { errors },
   } = useForm<EnquiryValues>({
     resolver: zodResolver(enquirySchema),
     defaultValues: { parentName: "", phone: "", childAge: "", program: "", message: "" },
   });
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const requestedProgram = params.get("program");
+    const requestedCareType = params.get("careType");
+    const requestedTuitionType = params.get("tuitionType");
+
+    if (requestedProgram && enquiryOptions().includes(requestedProgram)) {
+      setValue("program", requestedProgram);
+    }
+
+    if (requestedProgram === dayCareOptions.enquiryProgram) {
+      const selectedCare = dayCareOptions.items.find(
+        (option) => option.enquiryType === requestedCareType,
+      );
+      if (selectedCare) setValue("message", `I'm interested in ${selectedCare.title}.`);
+    }
+
+    if (requestedProgram === tuitionPrograms.enquiryProgram) {
+      const selectedTuition = tuitionPrograms.items.find(
+        (option) => option.enquiryType === requestedTuitionType,
+      );
+      if (selectedTuition) {
+        setValue("message", `I'm interested in ${selectedTuition.enquiryType}.`);
+      }
+    }
+  }, [setValue]);
 
   return (
     <form

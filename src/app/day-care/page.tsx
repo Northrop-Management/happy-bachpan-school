@@ -1,31 +1,27 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { getService } from "@/data/home/services";
-import { seo } from "@/data/seo";
 import { pageMetadata } from "@/lib/seo";
-import { sectionSpacing } from "@/lib/utils";
-import { PageHeader } from "@/components/layout/PageHeader";
-import { Container } from "@/components/shared/Container";
-import { ServiceCard } from "@/components/home/services/ServiceCard";
+import { AboutDayCare } from "@/components/day-care/about/AboutDayCare";
+import { DayCareHero } from "@/components/day-care/hero/DayCareHero";
+import { DayCareRoutine } from "@/components/day-care/routine/DayCareRoutine";
+import { ProgramFAQ } from "@/components/programs/ProgramFAQ";
+import { RelatedBlogs } from "@/components/programs/RelatedBlogs";
+import { dayCareBlogs } from "@/data/day-care/blogs";
+import { dayCareFaq } from "@/data/day-care/faq";
+import { dayCareSeo } from "@/data/day-care/seo";
 
-function ServicePage({ id }: { id: "day-care" | "tuition" }) {
-  const service = getService(id);
-  if (!service) notFound();
-  return (
-    <>
-      <PageHeader title={service.title} description={service.summary} />
-      <section className={sectionSpacing}>
-        <Container>
-          <ServiceCard service={service} />
-          <p className="mt-4 text-sm">Please call the school to confirm availability, food, and class timings.</p>
-        </Container>
-      </section>
-    </>
-  );
-}
-
-export const metadata: Metadata = pageMetadata(seo.dayCare.title, seo.dayCare.description, "/day-care");
+export const metadata: Metadata = {
+  ...pageMetadata(dayCareSeo.title, dayCareSeo.description, "/day-care"),
+  title: { absolute: dayCareSeo.title },
+};
 
 export default function DayCarePage() {
-  return <ServicePage id="day-care" />;
+  return (
+    <>
+      <DayCareHero />
+      <AboutDayCare />
+      <DayCareRoutine />
+      <ProgramFAQ data={dayCareFaq} />
+      <RelatedBlogs data={dayCareBlogs} />
+    </>
+  );
 }

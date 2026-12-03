@@ -4,11 +4,16 @@ import { useId, useState } from "react";
 import Link from "next/link";
 import { CircleHelp, Minus, Plus } from "lucide-react";
 import { Container } from "@/components/shared/Container";
-import type { ProgramData } from "@/types/program";
+import type { ProgramData, ProgramFAQData } from "@/types/program";
 
-export function ProgramFAQ({ data }: { data: ProgramData }) {
+export function ProgramFAQ({
+  data,
+}: {
+  data: ProgramData | ProgramFAQData;
+}) {
+  const faqData = "faqs" in data ? data.faqs : data;
   const [openId, setOpenId] = useState<string | null>(
-    data.faqs.items[0]?.id ?? null,
+    faqData.items[0]?.id ?? null,
   );
   const instanceId = useId();
 
@@ -26,15 +31,15 @@ export function ProgramFAQ({ data }: { data: ProgramData }) {
             id="program-faq-heading"
             className="mt-4 font-heading text-3xl leading-tight font-semibold text-deep sm:text-4xl"
           >
-            {data.faqs.heading}
+            {faqData.heading}
           </h2>
           <p className="mt-3 max-w-md text-base leading-7 text-body">
-            {data.faqs.description}
+            {faqData.description}
           </p>
         </div>
 
         <div className="space-y-3">
-          {data.faqs.items.map((item) => {
+          {faqData.items.map((item) => {
             const isOpen = openId === item.id;
             const triggerId = `${instanceId}-${item.id}-trigger`;
             const panelId = `${instanceId}-${item.id}-panel`;

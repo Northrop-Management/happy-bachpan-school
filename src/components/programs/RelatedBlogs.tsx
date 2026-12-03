@@ -6,9 +6,14 @@ import { ArrowRight } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import { Container } from "@/components/shared/Container";
 import { revealTransition, viewportOnce } from "@/lib/animations";
-import type { ProgramData } from "@/types/program";
+import type { ProgramData, ProgramRelatedBlogsData } from "@/types/program";
 
-export function RelatedBlogs({ data }: { data: ProgramData }) {
+export function RelatedBlogs({
+  data,
+}: {
+  data: ProgramData | ProgramRelatedBlogsData;
+}) {
+  const blogData = "relatedBlogs" in data ? data.relatedBlogs : data;
   const reduceMotion = useReducedMotion();
 
   return (
@@ -22,15 +27,15 @@ export function RelatedBlogs({ data }: { data: ProgramData }) {
             id="related-blogs-heading"
             className="font-heading text-3xl leading-tight font-semibold text-deep sm:text-4xl"
           >
-            {data.relatedBlogs.heading}
+            {blogData.heading}
           </h2>
           <p className="mt-3 text-base leading-7 text-body sm:text-lg">
-            {data.relatedBlogs.description}
+            {blogData.description}
           </p>
         </div>
 
         <div className="mt-9 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {data.relatedBlogs.items.map((blog, index) => {
+          {blogData.items.map((blog, index) => {
             const title = (
               <h3 className="font-heading text-xl leading-snug font-semibold text-deep">
                 {blog.title}
@@ -46,14 +51,26 @@ export function RelatedBlogs({ data }: { data: ProgramData }) {
                 viewport={viewportOnce}
                 transition={{ ...revealTransition, delay: index * 0.08 }}
               >
-                <div className="relative aspect-[16/10] overflow-hidden">
-                  <Image
-                    src={blog.image}
-                    alt={blog.imageAlt}
-                    fill
-                    sizes="(min-width: 1024px) 380px, (min-width: 768px) 45vw, 100vw"
-                    className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
-                  />
+                <div className="relative aspect-[16/10] overflow-hidden bg-mint">
+                  {blog.image ? (
+                    <Image
+                      src={blog.image}
+                      alt={blog.imageAlt}
+                      fill
+                      sizes="(min-width: 1024px) 380px, (min-width: 768px) 45vw, 100vw"
+                      className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                    />
+                  ) : (
+                    <div
+                      className="absolute inset-0 grid place-items-center px-6 text-center"
+                      role="img"
+                      aria-label={`Image placeholder: ${blog.imageAlt}`}
+                    >
+                      <span className="rounded-full border border-primary/15 bg-white/80 px-4 py-2 text-sm font-semibold text-deep">
+                        Photo to be added
+                      </span>
+                    </div>
+                  )}
                 </div>
                 <div className="flex flex-1 flex-col p-5">
                   {blog.href ? (

@@ -11,7 +11,7 @@ export const services: ServiceOffering[] = [
       "Safe and hygienic environment",
       "Nutritious food and personal care",
     ],
-    cta: { label: "Enquire for Day Care", href: "/contact" },
+    cta: { label: "Explore Day Care", href: "/day-care" },
     tone: "mint",
     scene: "care",
     icon: "baby",
@@ -24,7 +24,10 @@ export const services: ServiceOffering[] = [
     summary:
       "Support classes for children who need extra practice, from early years through Class 5.",
     points: ["Nursery to Class 5", "Abacus", "Vedic Maths"],
-    cta: { label: "Enquire for Tuition", href: "/contact" },
+    cta: {
+      label: "Enquire for Tuition",
+      href: "/contact?program=Tuition+Classes",
+    },
     tone: "butter",
     scene: "book",
     icon: "calculator",

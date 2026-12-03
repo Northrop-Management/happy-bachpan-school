@@ -35,6 +35,34 @@ export type ProgramCurriculumIcon =
   | "messages-square"
   | "lightbulb";
 
+export interface ProgramFAQItem {
+  id: string;
+  question: string;
+  answer: string;
+  link?: { label: string; href: string };
+}
+
+export interface ProgramFAQData {
+  heading: string;
+  description: string;
+  items: ProgramFAQItem[];
+}
+
+export interface ProgramRelatedBlog {
+  id: string;
+  title: string;
+  image: string | null;
+  imageAlt: string;
+  description: string;
+  href: string | null;
+}
+
+export interface ProgramRelatedBlogsData {
+  heading: string;
+  description: string;
+  items: ProgramRelatedBlog[];
+}
+
 export interface ProgramData {
   slug: string;
   name: string;
@@ -70,28 +98,8 @@ export interface ProgramData {
     sessions: string[];
     approvalNote: string;
   };
-  faqs: {
-    heading: string;
-    description: string;
-    items: Array<{
-      id: string;
-      question: string;
-      answer: string;
-      link?: { label: string; href: string };
-    }>;
-  };
-  relatedBlogs: {
-    heading: string;
-    description: string;
-    items: Array<{
-      id: string;
-      title: string;
-      image: string;
-      imageAlt: string;
-      description: string;
-      href: string | null;
-    }>;
-  };
+  faqs: ProgramFAQData;
+  relatedBlogs: ProgramRelatedBlogsData;
   seo: {
     title: string;
     description: string;

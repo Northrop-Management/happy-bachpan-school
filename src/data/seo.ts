@@ -15,21 +15,6 @@ export const seo = {
     description:
       "Explore Toddlers, Play Group, Pre-Nursery, Nursery, and Kindergarten at Happy Bachpan School in Palam, New Delhi.",
   },
-  dayCare: {
-    title: "Day Care",
-    description:
-      "Day care at Happy Bachpan School in Raj Nagar, Palam, with monthly and hourly options in a safe and hygienic setting.",
-  },
-  tuition: {
-    title: "Tuition Classes",
-    description:
-      "Tuition at Happy Bachpan School from Nursery to Class 5, including Abacus and Vedic Maths. Call to confirm batches.",
-  },
-  facilities: {
-    title: "Facilities",
-    description:
-      "Air-conditioned classrooms, CCTV, activity spaces, and a hygienic environment at Happy Bachpan School, Palam, New Delhi.",
-  },
   gallery: {
     title: "School Gallery",
     description:

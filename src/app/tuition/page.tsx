@@ -1,28 +1,29 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { getService } from "@/data/home/services";
-import { seo } from "@/data/seo";
+import { ProgramFAQ } from "@/components/programs/ProgramFAQ";
+import { RelatedBlogs } from "@/components/programs/RelatedBlogs";
+import { TuitionStructuredData } from "@/components/tuition/TuitionStructuredData";
+import { AboutTuition } from "@/components/tuition/about/AboutTuition";
+import { TuitionHero } from "@/components/tuition/hero/TuitionHero";
+import { TuitionPrograms } from "@/components/tuition/programs/TuitionPrograms";
+import { tuitionBlogs } from "@/data/tuition/blogs";
+import { tuitionFaq } from "@/data/tuition/faq";
+import { tuitionSeo } from "@/data/tuition/seo";
 import { pageMetadata } from "@/lib/seo";
-import { sectionSpacing } from "@/lib/utils";
-import { PageHeader } from "@/components/layout/PageHeader";
-import { Container } from "@/components/shared/Container";
-import { ServiceCard } from "@/components/home/services/ServiceCard";
 
-export const metadata: Metadata = pageMetadata(seo.tuition.title, seo.tuition.description, "/tuition");
+export const metadata: Metadata = {
+  ...pageMetadata(tuitionSeo.title, tuitionSeo.description, tuitionSeo.canonicalPath),
+  title: { absolute: tuitionSeo.title },
+};
 
 export default function TuitionPage() {
-  const service = getService("tuition");
-  if (!service) notFound();
-
   return (
     <>
-      <PageHeader title={service.title} description={service.summary} />
-      <section className={sectionSpacing}>
-        <Container>
-          <ServiceCard service={service} />
-          <p className="mt-4 text-sm">Batch timings are confirmed by the school. Call before visiting for a class.</p>
-        </Container>
-      </section>
+      <TuitionStructuredData />
+      <TuitionHero />
+      <AboutTuition />
+      <TuitionPrograms />
+      <ProgramFAQ data={tuitionFaq} />
+      <RelatedBlogs data={tuitionBlogs} />
     </>
   );
 }

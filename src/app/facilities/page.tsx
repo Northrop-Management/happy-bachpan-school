@@ -1,23 +1,28 @@
 import type { Metadata } from "next";
-import { seo } from "@/data/seo";
+import { ProgramFAQ } from "@/components/programs/ProgramFAQ";
+import { FacilitiesSection } from "@/components/facilities/details/FacilitiesSection";
+import { FacilitiesHero } from "@/components/facilities/hero/FacilitiesHero";
+import { LearningSpaces } from "@/components/facilities/introduction/LearningSpaces";
+import { facilitiesFaq } from "@/data/facilities/faq";
+import { facilitiesSeo } from "@/data/facilities/seo";
 import { pageMetadata } from "@/lib/seo";
-import { sectionSpacing } from "@/lib/utils";
-import { PageHeader } from "@/components/layout/PageHeader";
-import { FacilitiesSection } from "@/components/home/facilities/FacilitiesSection";
 
-export const metadata: Metadata = pageMetadata(seo.facilities.title, seo.facilities.description, "/facilities");
+export const metadata: Metadata = {
+  ...pageMetadata(
+    facilitiesSeo.openGraph.title,
+    facilitiesSeo.openGraph.description,
+    facilitiesSeo.canonicalPath,
+  ),
+  title: { absolute: facilitiesSeo.title },
+};
 
 export default function FacilitiesPage() {
   return (
     <>
-      <PageHeader
-        eyebrow="Our Facilities"
-        title="Spaces made for little learners"
-        description="Air-conditioned classrooms, CCTV, activity areas, and a hygienic setting."
-      />
-      <div className={sectionSpacing}>
-        <FacilitiesSection />
-      </div>
+      <FacilitiesHero />
+      <LearningSpaces />
+      <FacilitiesSection />
+      <ProgramFAQ data={facilitiesFaq} />
     </>
   );
 }

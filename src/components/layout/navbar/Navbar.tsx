@@ -14,7 +14,7 @@ export function Navbar() {
         <Container className="flex h-16 items-center gap-3 lg:h-[4.5rem]">
           <Logo className="mr-auto" />
           <DesktopNav />
-          <Button href={admissionCta.href} className="hidden px-4 sm:inline-flex xl:px-6">
+          <Button href={admissionCta.href} className="hidden px-4 sm:inline-flex xl:ml-10 xl:px-6">
             <span className="xl:hidden">Enquire</span>
             <span className="hidden xl:inline">{admissionCta.label}</span>
           </Button>
