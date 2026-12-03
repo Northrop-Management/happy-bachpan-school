@@ -16,15 +16,21 @@ type Shared = {
   variant?: Variant;
   className?: string;
   showArrow?: boolean;
+  compact?: boolean;
 };
 
 type LinkButton = Shared & { href: string };
 type NativeButton = Shared &
   React.ButtonHTMLAttributes<HTMLButtonElement> & { href?: undefined };
 
-function classes(variant: Variant, className?: string) {
+function classes(variant: Variant, className?: string, compact = false) {
   return cn(
-    "inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-center font-heading text-base font-semibold motion-safe:transition motion-safe:hover:-translate-y-0.5",
+    cn(
+      "inline-flex items-center justify-center gap-2 rounded-full text-center font-heading font-semibold motion-safe:transition motion-safe:hover:-translate-y-0.5",
+      compact
+        ? "min-h-10 px-5 text-sm md:min-h-12 md:px-6 md:text-base"
+        : "min-h-12 px-6 text-base",
+    ),
     variants[variant],
     className,
   );
@@ -40,8 +46,8 @@ function Content({ children, showArrow }: { children: React.ReactNode; showArrow
 }
 
 export function Button(props: LinkButton | NativeButton) {
-  const { children, variant = "primary", className, showArrow } = props;
-  const style = classes(variant, className);
+  const { children, variant = "primary", className, showArrow, compact = false } = props;
+  const style = classes(variant, className, compact);
 
   if ("href" in props && props.href) {
     const external = /^(tel:|mailto:|https?:)/.test(props.href);
@@ -60,8 +66,14 @@ export function Button(props: LinkButton | NativeButton) {
     );
   }
 
-  const { variant: _variant, className: _className, showArrow: _showArrow, children: _children, ...buttonProps } =
-    props;
+  const {
+    variant: _variant,
+    className: _className,
+    showArrow: _showArrow,
+    compact: _compact,
+    children: _children,
+    ...buttonProps
+  } = props;
 
   return (
     <button className={style} {...buttonProps}>

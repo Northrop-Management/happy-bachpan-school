@@ -1,5 +1,6 @@
 import { MessageCircle, Phone } from "lucide-react";
 import { school } from "@/data/school";
+import { AdmissionEnquiryButton } from "@/components/contact/AdmissionEnquiryButton";
 
 export function FloatingActions() {
   return (
@@ -11,13 +12,10 @@ export function FloatingActions() {
         <Phone className="size-4" aria-hidden />
         Call
       </a>
-      <a
-        href="/contact"
-        className="inline-flex min-h-12 items-center gap-2 rounded-full bg-sun px-4 text-sm font-semibold text-navy shadow-card"
-      >
+      <AdmissionEnquiryButton className="inline-flex min-h-12 items-center gap-2 rounded-full px-4 text-sm font-semibold shadow-card">
         <MessageCircle className="size-4" aria-hidden />
         Enquire
-      </a>
+      </AdmissionEnquiryButton>
     </div>
   );
 }

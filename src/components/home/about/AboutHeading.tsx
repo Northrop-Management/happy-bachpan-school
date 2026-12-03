@@ -35,9 +35,6 @@ export function AboutHeading() {
           </svg>
         </span>
       </motion.h2>
-      <svg className="absolute -right-1 bottom-[4px] h-[42px] w-[42px] text-sun md:-right-3 md:h-[52px] md:w-[52px]" viewBox="0 0 52 52" fill="none" aria-hidden>
-        <path d="M8 34L24 41M4 20L19 25M15 8L23 18" stroke="currentColor" strokeWidth="6" strokeLinecap="round" />
-      </svg>
     </div>
   );
 }

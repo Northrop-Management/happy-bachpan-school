@@ -1,10 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import {
   ArrowUpRight,
-  ChevronRight,
   Clock,
   Mail,
   MapPin,
@@ -60,31 +58,12 @@ function ContactHero() {
       <div className="absolute inset-0 -z-10 bg-deep/75" aria-hidden="true" />
 
       <Container className="relative">
-        <nav aria-label="Breadcrumb">
-          <ol className="flex items-center justify-center gap-2 text-sm font-semibold text-white/85">
-            <li>
-              <Link
-                href="/"
-                className="rounded-sm hover:text-sun focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun"
-              >
-                Home
-              </Link>
-            </li>
-            <li aria-hidden="true">
-              <ChevronRight className="size-4" />
-            </li>
-            <li aria-current="page" className="text-white">
-              Contact Us
-            </li>
-          </ol>
-        </nav>
-
         <motion.div
           initial={reduceMotion ? false : { opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: reduceMotion ? 0 : 0.55, ease: "easeOut" }}
         >
-          <p className="mt-4 text-xs font-bold tracking-[0.16em] text-sun sm:text-sm">
+          <p className="text-xs font-bold tracking-[0.16em] text-sun sm:text-sm">
             WE&apos;D LOVE TO HEAR FROM YOU
           </p>
           <h1

@@ -120,11 +120,6 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
                   sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                   className="block h-auto w-full rounded-2xl transition-transform duration-300 group-hover:scale-[1.015]"
                 />
-                <span className="mt-3 inline-flex rounded-full bg-butter px-3 py-1 text-xs font-bold text-navy">
-                  {photo.status === "illustration" ? "Illustrative visual" : "Verified school photo"}
-                </span>
-                <span className="mt-2 block font-heading text-lg font-semibold text-navy">{photo.title}</span>
-                <span className="mt-1 block text-sm leading-6 text-body">{photo.caption}</span>
               </motion.button>
             </li>
           ))}
@@ -162,13 +157,8 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
         {activePhoto ? (
           <div className="flex h-full flex-col">
             <header className="flex shrink-0 items-center justify-between gap-4 px-4 py-3 sm:px-7 sm:py-5">
-              <div className="min-w-0">
-                <p className="text-xs font-bold tracking-wide text-sun uppercase">
-                  {activePhoto.status === "illustration" ? "Illustrative visual" : "Verified school photo"}
-                </p>
-                <h2 id="gallery-lightbox-title" className="truncate font-heading text-lg font-semibold sm:text-2xl">
-                  {activePhoto.title}
-                </h2>
+              <div>
+                <h2 id="gallery-lightbox-title" className="sr-only">{activePhoto.title}</h2>
                 <p id="gallery-lightbox-instructions" className="sr-only">
                   Use the left and right arrow keys or the previous and next buttons to browse photos. On touchscreens, swipe the image.
                 </p>
@@ -206,7 +196,7 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
               </div>
             </header>
 
-            <figure
+            <div
               className="flex min-h-0 flex-1 flex-col items-center justify-center px-3 pb-5 touch-pan-y sm:px-7"
               onClick={(event) => {
                 if (event.target === event.currentTarget) setActiveIndex(null);
@@ -223,10 +213,7 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
                   className="object-contain"
                 />
               </div>
-              <figcaption className="mt-3 max-w-3xl px-2 text-center text-sm leading-6 text-white/80 sm:text-base">
-                {activePhoto.caption}
-              </figcaption>
-            </figure>
+            </div>
           </div>
         ) : null}
       </dialog>

@@ -7,12 +7,14 @@ import { motion, useReducedMotion } from "motion/react";
 import { Container } from "@/components/shared/Container";
 import type { ProgramData } from "@/types/program";
 
+const mobileHeroImage = "/images/programs/cheerful-classroom-circle-mobile.webp";
+
 export function ProgramHero({ data }: { data: ProgramData }) {
   const reduceMotion = useReducedMotion();
 
   return (
     <section
-      className="relative isolate min-h-[520px] overflow-hidden bg-white sm:min-h-[540px] lg:aspect-[2.8/1] lg:min-h-[560px]"
+      className="relative isolate min-h-[calc(100svh-3.75rem)] overflow-hidden bg-white sm:min-h-[calc(100svh-4rem)] md:min-h-[540px] lg:aspect-[2.8/1] lg:min-h-[560px]"
       aria-labelledby="program-hero-heading"
     >
       <motion.div
@@ -21,20 +23,24 @@ export function ProgramHero({ data }: { data: ProgramData }) {
         animate={{ scale: 1 }}
         transition={{ duration: 0.85, ease: "easeOut" }}
       >
-        <Image
-          src={data.hero.image}
-          alt={data.hero.imageAlt}
-          fill
-          preload
-          sizes="100vw"
-          className="object-cover object-left lg:object-center"
-        />
+        <picture className="absolute inset-0 block">
+          <source media="(max-width: 767px)" srcSet={mobileHeroImage} type="image/webp" />
+          <Image
+            src={data.hero.image}
+            alt={data.hero.imageAlt}
+            fill
+            loading="eager"
+            fetchPriority="high"
+            sizes="100vw"
+            className="object-cover object-center md:object-left lg:object-center"
+          />
+        </picture>
       </motion.div>
 
       {data.hero.leftDecoration ? (
         <svg
           aria-hidden="true"
-          className="pointer-events-none absolute left-0 top-1/2 z-[1] hidden h-72 w-20 -translate-y-1/2 text-primary sm:block sm:h-80 sm:w-24"
+          className="pointer-events-none absolute left-0 top-[18%] z-[1] h-44 w-6 text-primary sm:top-1/2 sm:h-80 sm:w-24 sm:-translate-y-1/2"
           viewBox="0 0 120 360"
           focusable="false"
         >
@@ -46,8 +52,8 @@ export function ProgramHero({ data }: { data: ProgramData }) {
       ) : null}
 
       <Container
-        className={`relative z-10 flex min-h-[520px] items-center py-9 sm:min-h-[540px] lg:h-full lg:min-h-0 ${
-          data.hero.leftDecoration ? "sm:pl-24" : ""
+        className={`relative z-10 flex min-h-[calc(100svh-3.75rem)] items-start py-4 sm:min-h-[calc(100svh-4rem)] sm:py-6 md:min-h-[540px] md:items-center md:py-9 lg:h-full lg:min-h-0 ${
+          data.hero.leftDecoration ? "pl-10 sm:pl-24" : ""
         }`}
       >
         <motion.div
@@ -82,7 +88,7 @@ export function ProgramHero({ data }: { data: ProgramData }) {
 
           <h1
             id="program-hero-heading"
-            className="mt-6 font-heading text-[2rem] leading-tight font-semibold tracking-tight text-deep sm:text-5xl lg:text-[3.5rem]"
+            className="mt-6 max-w-[15rem] font-heading text-[2rem] leading-tight font-semibold tracking-tight text-deep sm:max-w-[18rem] sm:text-5xl md:max-w-[590px] lg:text-[3.5rem]"
           >
             {data.hero.heading}
           </h1>
@@ -90,7 +96,7 @@ export function ProgramHero({ data }: { data: ProgramData }) {
             <Baby className="size-4" aria-hidden="true" />
             {data.ageGroup}
           </span>
-          <p className="mt-4 font-heading text-xl leading-snug font-medium text-primary sm:text-2xl">
+          <p className="mt-4 max-w-[18rem] font-heading text-xl leading-snug font-medium text-primary sm:text-2xl md:max-w-none">
             {data.hero.tagline}
           </p>
           <p className="mt-2 max-w-[520px] text-sm leading-6 text-body sm:text-base sm:leading-7">

@@ -10,9 +10,9 @@ import { FooterContact } from "@/components/layout/footer/FooterContact";
 export function Footer() {
   return (
     <footer className="bg-deep text-white">
-      <Container className="grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
-        <div>
-          <div className="rounded-2xl bg-white px-3 py-2">
+      <Container className="grid grid-cols-2 gap-x-5 gap-y-8 py-10 md:gap-10 md:py-14 md:grid-cols-2 lg:grid-cols-4">
+        <div className="col-span-2 md:col-span-1">
+          <div className="px-3 py-2">
             <Logo />
           </div>
           <p className="mt-4 max-w-xs text-sm leading-6 text-white/80">{footerContent.summary}</p>
@@ -31,7 +31,9 @@ export function Footer() {
             ))}
           </ul>
         </div>
-        <FooterContact />
+        <div className="col-span-2 md:col-span-1">
+          <FooterContact />
+        </div>
       </Container>
       <div className="border-t border-white/15">
         <Container className="flex flex-col gap-2 py-4 text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between">

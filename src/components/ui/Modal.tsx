@@ -24,7 +24,7 @@ export function Modal({ open, title, onClose, children }: ModalProps) {
     <dialog
       ref={dialogRef}
       onClose={onClose}
-      className="w-[min(100%-2rem,40rem)] rounded-3xl bg-white p-0 text-navy shadow-card backdrop:bg-navy/50"
+      className="max-h-[calc(100dvh-2rem)] w-[min(100%-2rem,40rem)] overflow-y-auto rounded-3xl bg-white p-0 text-navy shadow-card backdrop:bg-navy/50"
     >
       <div className="flex items-start justify-between gap-4 border-b border-mint px-5 py-4">
         <h2 className="font-heading text-2xl font-semibold">{title}</h2>

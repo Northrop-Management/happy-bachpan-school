@@ -6,6 +6,8 @@ import { Navbar } from "@/components/layout/navbar/Navbar";
 import { Footer } from "@/components/layout/footer/Footer";
 import { FloatingActions } from "@/components/layout/FloatingActions";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { ScrollToTopOnRouteChange } from "@/components/layout/ScrollToTopOnRouteChange";
+import { AdmissionEnquiryProvider } from "@/components/contact/AdmissionEnquiryProvider";
 import "./globals.css";
 
 const fredoka = Fredoka({
@@ -45,21 +47,24 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${fredoka.variable} ${nunito.variable} h-full`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${fredoka.variable} ${nunito.variable} h-full`}>
       <body className="flex min-h-full flex-col overflow-x-clip bg-cream text-body antialiased">
-        <a
-          href="#main"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2"
-        >
-          Skip to content
-        </a>
-        <Navbar />
-        <main id="main" className="flex-1">
-          {children}
-        </main>
-        <Footer />
-        <FloatingActions />
-        <JsonLd />
+        <AdmissionEnquiryProvider>
+          <ScrollToTopOnRouteChange />
+          <a
+            href="#main"
+            className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2"
+          >
+            Skip to content
+          </a>
+          <Navbar />
+          <main id="main" className="flex-1">
+            {children}
+          </main>
+          <Footer />
+          <FloatingActions />
+          <JsonLd />
+        </AdmissionEnquiryProvider>
       </body>
     </html>
   );

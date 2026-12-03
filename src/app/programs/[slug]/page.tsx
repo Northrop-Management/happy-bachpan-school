@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/seo";
 import { sectionSpacing } from "@/lib/utils";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Container } from "@/components/shared/Container";
-import { Button } from "@/components/ui/Button";
+import { AdmissionEnquiryButton } from "@/components/contact/AdmissionEnquiryButton";
 import { PhotoSlot } from "@/components/shared/PhotoSlot";
 import { ProgramContentPage } from "@/components/programs/ProgramContentPage";
 
@@ -61,9 +61,9 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
             <p className="mt-4 text-sm leading-6">
               This page introduces the program. Class timings and fees are confirmed by the school during enquiry.
             </p>
-            <Button href="/contact" className="mt-6" showArrow>
+            <AdmissionEnquiryButton className="mt-6" showArrow>
               Enquire for Admission
-            </Button>
+            </AdmissionEnquiryButton>
           </div>
         </Container>
       </section>

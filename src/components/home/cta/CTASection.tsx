@@ -1,6 +1,7 @@
 import { ctaContent } from "@/data/home/cta";
 import { Container } from "@/components/shared/Container";
 import { Button } from "@/components/ui/Button";
+import { AdmissionEnquiryButton } from "@/components/contact/AdmissionEnquiryButton";
 
 export function CTASection() {
   return (
@@ -13,11 +14,11 @@ export function CTASection() {
             {ctaContent.title}
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-base text-navy/80 md:text-lg">{ctaContent.description}</p>
-          <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-            <Button href={ctaContent.primaryCta.href} variant="deep">
+          <div className="mt-6 grid grid-cols-2 gap-3 sm:flex sm:justify-center">
+            <AdmissionEnquiryButton className="w-full min-w-0 px-2 sm:w-auto sm:px-6" variant="deep">
               {ctaContent.primaryCta.label}
-            </Button>
-            <Button href={ctaContent.secondaryCta.href} variant="light">
+            </AdmissionEnquiryButton>
+            <Button className="w-full min-w-0 px-2 sm:w-auto sm:px-6" href={ctaContent.secondaryCta.href} variant="light">
               {ctaContent.secondaryCta.label}
             </Button>
           </div>

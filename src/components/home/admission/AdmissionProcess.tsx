@@ -2,7 +2,7 @@ import { admissionContent, admissionSteps } from "@/data/home/admission";
 import { sectionSpacing } from "@/lib/utils";
 import { Container } from "@/components/shared/Container";
 import { SectionHeading } from "@/components/shared/SectionHeading";
-import { Button } from "@/components/ui/Button";
+import { AdmissionEnquiryButton } from "@/components/contact/AdmissionEnquiryButton";
 import { AdmissionStep } from "@/components/home/admission/AdmissionStep";
 
 export function AdmissionProcess() {
@@ -23,9 +23,9 @@ export function AdmissionProcess() {
           ))}
         </ol>
         <div className="mt-8 text-center">
-          <Button href={admissionContent.cta.href} showArrow>
+          <AdmissionEnquiryButton showArrow>
             {admissionContent.cta.label}
-          </Button>
+          </AdmissionEnquiryButton>
         </div>
       </Container>
     </section>

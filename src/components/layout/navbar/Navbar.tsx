@@ -1,5 +1,5 @@
 import { admissionCta } from "@/data/navigation";
-import { Button } from "@/components/ui/Button";
+import { AdmissionEnquiryButton } from "@/components/contact/AdmissionEnquiryButton";
 import { Container } from "@/components/shared/Container";
 import { Logo } from "@/components/shared/Logo";
 import { DesktopNav } from "@/components/layout/navbar/DesktopNav";
@@ -9,15 +9,19 @@ import { TopBar } from "@/components/layout/navbar/TopBar";
 export function Navbar() {
   return (
     <header className="sticky top-0 z-40">
-      <TopBar />
-      <div className="border-b border-mint/80 bg-white/95 backdrop-blur">
-        <Container className="flex h-16 items-center gap-3 lg:h-[4.5rem]">
-          <Logo className="mr-auto" />
+      <div className="hidden md:block">
+        <TopBar />
+      </div>
+      <div className="border-b border-mint/80 bg-cream/90 backdrop-blur md:bg-white/95">
+        <Container className="flex h-[3.75rem] items-center gap-3 md:h-16 lg:h-[4.5rem]">
+          <Logo className="mr-auto" mobileBranding />
           <DesktopNav />
-          <Button href={admissionCta.href} className="hidden px-4 sm:inline-flex xl:ml-10 xl:px-6">
-            <span className="xl:hidden">Enquire</span>
-            <span className="hidden xl:inline">{admissionCta.label}</span>
-          </Button>
+          <div className="hidden md:block">
+            <AdmissionEnquiryButton className="px-4 xl:ml-14 xl:px-6">
+              <span className="xl:hidden">Enquire</span>
+              <span className="hidden xl:inline">{admissionCta.label}</span>
+            </AdmissionEnquiryButton>
+          </div>
           <MobileNav />
         </Container>
       </div>
