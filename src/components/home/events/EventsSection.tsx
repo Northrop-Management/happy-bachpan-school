@@ -14,7 +14,7 @@ export function EventsSection() {
           title={eventsContent.title}
           description={eventsContent.description}
         />
-        <ul className="mt-8 grid gap-4 md:grid-cols-3">
+        <ul className="mt-8 grid gap-4 tablet:grid-cols-3">
           {events.map((event) => (
             <li key={event.id}>
               <EventCard event={event} />

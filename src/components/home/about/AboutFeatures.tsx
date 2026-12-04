@@ -13,7 +13,7 @@ export function AboutFeatures() {
       {aboutContent.points.map((point, index) => (
         <motion.li
           key={point}
-          className="flex items-center gap-3 text-[15px] font-semibold text-navy md:text-base"
+          className="flex items-center gap-3 text-[15px] font-semibold text-navy tablet:text-base"
           initial={reduce ? false : { opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={viewportOnce}

@@ -25,7 +25,7 @@ export function AboutContent({ extended = false, showHeading = true }: { extende
           </motion.div>
           <AboutHeading />
           <motion.p
-            className="mt-6 max-w-[590px] text-[15px] leading-[1.65] text-body sm:text-[16px] md:text-[17px]"
+            className="mt-6 max-w-[590px] text-[15px] leading-[1.65] text-body sm:text-[16px] tablet:text-[17px]"
             initial={reduce ? false : { opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={viewportOnce}

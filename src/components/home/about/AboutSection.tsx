@@ -6,7 +6,7 @@ import { AboutCollage } from "@/components/home/about/AboutImageCollage";
 export function AboutSection() {
   return (
     <section id="about" className={`${sectionSpacing} relative overflow-hidden bg-cream`} aria-labelledby="about-heading">
-      <Container className="grid items-center gap-10 lg:grid-cols-[48%_52%] lg:gap-10 xl:gap-16">
+      <Container className="grid items-center gap-10 tablet:grid-cols-2 tablet:gap-6 lg:grid-cols-[48%_52%] lg:gap-10 xl:gap-16">
         <AboutCollage />
         <AboutContent />
       </Container>

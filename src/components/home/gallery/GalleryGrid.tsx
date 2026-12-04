@@ -33,7 +33,7 @@ export function GalleryGrid({ detailed = false }: { detailed?: boolean }) {
   return (
     <>
       {previewItems.length > 0 ? (
-        <ul className="grid grid-cols-2 gap-3 md:grid-cols-4 md:grid-rows-2">
+        <ul className="grid grid-cols-2 gap-3 tablet:grid-cols-4 tablet:grid-rows-2">
           {previewItems.map((item) => (
             <li key={item.id} id={item.id} className={cn("scroll-mt-32", item.featured && "col-span-2 row-span-2")}>
               <button

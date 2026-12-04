@@ -8,7 +8,7 @@ export function EventCard({ event }: { event: SchoolEvent }) {
   return (
     <article className="overflow-hidden rounded-[1.5rem] bg-white shadow-soft ring-1 ring-mint">
       <div className={surfaceTone[event.tone]}>
-        <PhotoSlot src={event.image} alt={event.imageAlt} className="aspect-[16/10] w-full" sizes="(min-width: 768px) 30vw, 100vw" />
+        <PhotoSlot src={event.image} alt={event.imageAlt} className="aspect-[16/10] w-full" sizes="(min-width: 44rem) 30vw, 100vw" />
       </div>
       <div className="p-5">
         <h3 className="font-heading text-xl font-semibold text-navy">{event.title}</h3>

@@ -9,7 +9,7 @@ export function AboutMainImage({ image }: { image: AboutImage }) {
 
   return (
     <motion.div
-      className="absolute top-[38px] left-[9%] z-10 h-[235px] w-[78%] sm:top-[42px] sm:h-[330px] sm:w-[82%] md:top-[48px] md:h-[430px] md:w-[82%] lg:h-[440px]"
+      className="absolute top-[38px] left-[9%] z-10 h-[235px] w-[78%] sm:top-[42px] sm:h-[330px] sm:w-[82%] tablet:top-[40px] tablet:h-[360px] tablet:w-[82%] lg:top-[48px] lg:h-[440px]"
       initial={reduce ? false : { opacity: 0, x: -40, scale: 0.95 }}
       whileInView={{ opacity: 1, x: 0, scale: 1 }}
       viewport={{ once: true, amount: 0.2 }}
@@ -25,7 +25,7 @@ export function AboutMainImage({ image }: { image: AboutImage }) {
           src={image.src}
           alt={image.alt}
           fill
-          sizes="(min-width: 1024px) 430px, (min-width: 768px) 400px, 78vw"
+          sizes="(min-width: 64rem) 430px, (min-width: 44rem) 32vw, 78vw"
           className="object-cover"
         />
       </div>

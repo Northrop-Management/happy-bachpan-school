@@ -6,8 +6,8 @@ import { surfaceTone } from "@/lib/utils";
 
 export function ServiceCard({ service }: { service: ServiceOffering }) {
   return (
-    <article className={`grid overflow-hidden rounded-[1.75rem] shadow-card md:grid-cols-[0.9fr_1.1fr] ${surfaceTone[service.tone]}`}>
-      <PhotoSlot src={service.image} alt={service.imageAlt} className="min-h-56 w-full md:h-full" sizes="(min-width: 768px) 40vw, 100vw" />
+    <article className={`grid overflow-hidden rounded-[1.75rem] shadow-card tablet:grid-cols-[0.9fr_1.1fr] ${surfaceTone[service.tone]}`}>
+      <PhotoSlot src={service.image} alt={service.imageAlt} className="min-h-56 w-full tablet:h-full" sizes="(min-width: 44rem) 40vw, 100vw" />
       <div className="p-6 sm:p-8">
         <span className="inline-flex size-11 items-center justify-center rounded-2xl bg-white text-primary">
           <Icon name={service.icon} className="size-5" />

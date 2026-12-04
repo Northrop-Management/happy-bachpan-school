@@ -7,7 +7,7 @@ import { AboutPaperPlane } from "@/components/home/about/AboutPaperPlane";
 export function AboutCollage() {
   return (
     <div
-      className="relative mx-auto h-[300px] w-full max-w-[520px] sm:h-[390px] md:h-[520px] lg:h-[560px] lg:max-w-[590px]"
+      className="relative mx-auto h-[300px] w-full max-w-[520px] sm:h-[390px] tablet:h-[430px] lg:h-[560px] lg:max-w-[590px]"
       aria-label="Happy Bachpan school children"
     >
       <AboutPaperPlane />

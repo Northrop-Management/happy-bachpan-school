@@ -35,6 +35,10 @@
   --shadow-soft: 0 8px 24px rgb(16 45 80 / 0.06);
 }
 
+@theme {
+  --breakpoint-tablet: 44rem;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -108,5 +112,23 @@ body {
   *::before,
   *::after {
     scroll-behavior: auto !important;
+  }
+}
+
+@media (min-width: 626px) and (max-width: 828px) {
+  #facilities .facilities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #facilities .facilities-grid > li:nth-child(4) {
+    grid-column: auto;
+    width: auto;
+    margin-inline: 0;
+  }
+
+  #facilities .facilities-grid > li:nth-child(5) {
+    grid-column: 1 / -1;
+    width: calc(50% - 0.625rem);
+    margin-inline: auto;
   }
 }

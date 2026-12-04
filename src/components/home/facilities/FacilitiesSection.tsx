@@ -24,20 +24,20 @@ export function FacilitiesSection() {
           >
             Spaces made for <span className="text-primary">Little Learners</span>
           </h2>
-          <p className="mx-auto mt-3 max-w-2xl text-base leading-7 text-body md:text-lg">
+          <p className="mx-auto mt-3 max-w-2xl text-base leading-7 text-body tablet:text-lg">
             Comfortable classrooms and thoughtful spaces where children can learn, play, and grow.
           </p>
         </div>
 
-        <ul className="relative z-10 mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-6 lg:gap-5">
+        <ul className="facilities-grid relative z-10 mt-9 grid gap-5 sm:grid-cols-2 tablet:grid-cols-3 lg:grid-cols-6 lg:gap-5">
           {facilities.map((facility, index) => (
             <li
               key={facility.id}
               className={`relative ${
                 index === 3
-                  ? "sm:col-span-2 sm:mx-auto sm:w-[calc(50%-0.625rem)] lg:col-span-2 lg:col-start-2 lg:mx-0 lg:w-auto"
+                  ? "sm:col-span-2 sm:mx-auto sm:w-[calc(50%-0.625rem)] tablet:col-span-1 tablet:mx-0 tablet:w-auto lg:col-span-2 lg:col-start-2"
                   : index === 4
-                    ? "sm:col-span-2 sm:mx-auto sm:w-[calc(50%-0.625rem)] lg:col-span-2 lg:col-start-4 lg:mx-0 lg:w-auto"
+                    ? "sm:col-span-2 sm:mx-auto sm:w-[calc(50%-0.625rem)] tablet:col-span-1 tablet:mx-0 tablet:w-auto lg:col-span-2 lg:col-start-4"
                     : "lg:col-span-2"
               }`}
             >

@@ -9,7 +9,7 @@ import { PhotoSlot } from "@/components/shared/PhotoSlot";
 export function WhyChooseUs() {
   return (
     <section id="why-choose-us" className={`bg-butter ${sectionSpacing}`} aria-labelledby="why-heading">
-      <Container className="grid items-center gap-10 lg:grid-cols-2">
+      <Container className="grid items-center gap-10 tablet:grid-cols-2">
         <div>
           <SectionBadge>{whyChooseUs.badge}</SectionBadge>
           <h2 id="why-heading" className="mt-3 font-heading text-[2rem] leading-tight font-semibold text-navy md:text-[2.5rem] lg:text-[2.75rem]">

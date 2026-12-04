@@ -4,17 +4,17 @@ import { heroContent } from "@/data/home/hero";
 export function HeroVisual() {
   return (
     <div className="absolute inset-0">
-      <div className="absolute inset-0 bg-cream md:hidden">
+      <div className="absolute inset-0 bg-cream tablet:hidden">
         <Image
           src="/images/hero/Happy Preschool Playtime with Rainbow Toys.png"
           alt=""
           fill
           fetchPriority="high"
           sizes="100vw"
-          className="object-cover object-[center_4%]"
+          className="object-cover object-[center_4%] min-[626px]:object-[center_20%]"
         />
       </div>
-      <div className="absolute inset-0 hidden md:block">
+      <div className="absolute inset-0 hidden tablet:block">
         <Image
           src={heroContent.image}
           alt={heroContent.imageAlt}

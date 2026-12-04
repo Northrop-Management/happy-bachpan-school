@@ -14,8 +14,8 @@ export function LearningPhilosophy() {
           title={philosophy.title}
           description={philosophy.description}
         />
-        <ol className="relative mt-10 grid gap-4 md:grid-cols-3">
-          <span className="absolute top-10 right-[16%] left-[16%] hidden border-t-2 border-dashed border-primary/30 md:block" aria-hidden />
+        <ol className="relative mt-10 grid gap-4 tablet:grid-cols-3">
+          <span className="absolute top-10 right-[16%] left-[16%] hidden border-t-2 border-dashed border-primary/30 tablet:block" aria-hidden />
           {philosophy.stages.map((stage, index) => (
             <li key={stage.id} className={`relative rounded-[1.75rem] p-6 text-center ${surfaceTone[stage.tone]}`}>
               <span className="mx-auto inline-flex size-12 items-center justify-center rounded-full bg-white font-heading text-lg font-semibold text-primary shadow-soft">

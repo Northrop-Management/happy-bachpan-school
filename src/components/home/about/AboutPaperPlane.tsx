@@ -6,7 +6,7 @@ export function AboutPaperPlane() {
   const reduce = useReducedMotion();
 
   return (
-    <div className="pointer-events-none absolute top-[-4px] right-[2%] z-30 h-[120px] w-[150px] sm:top-[-10px] sm:right-[5%] md:top-[5px] md:h-[150px] md:w-[180px]" aria-hidden>
+    <div className="pointer-events-none absolute top-[-4px] right-[2%] z-30 h-[120px] w-[150px] sm:top-[-10px] sm:right-[5%] tablet:top-[5px] tablet:h-[150px] tablet:w-[180px]" aria-hidden>
       <svg className="absolute inset-0 h-full w-full overflow-visible" viewBox="0 0 180 150" fill="none">
         <path
           className="about-flight-path"

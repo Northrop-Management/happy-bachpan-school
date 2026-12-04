@@ -17,7 +17,7 @@ export function AdmissionProcess() {
           description={admissionContent.description}
         />
         <p className="mx-auto mt-3 max-w-2xl text-center text-sm font-semibold text-primary">{admissionContent.note}</p>
-        <ol className="mt-8 flex flex-col gap-4 md:flex-row">
+        <ol className="mt-8 flex flex-col gap-4 tablet:flex-row">
           {admissionSteps.map((step, index) => (
             <AdmissionStep key={step.id} step={step} index={index} />
           ))}

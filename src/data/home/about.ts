@@ -14,7 +14,7 @@ export const aboutContent: AboutContent = {
   ],
   images: [
     {
-      src: "/images/hero/about-girl.png",
+      src: "/images/WhatsApp Image 2026-12-03 at 9.31.05 AM.jpeg",
       alt: "Happy children in green and yellow school uniforms",
       shape: "blob",
       aspect: "aspect-[4/5]",
