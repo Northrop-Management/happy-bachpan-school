@@ -19,7 +19,5 @@ export const school: SchoolInfo = {
     postalCode: "110045",
     country: "India",
   },
-  mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    `Happy Bachpan School ${addressLine}`,
-  )}`,
+  mapsUrl: "https://maps.app.goo.gl/soA2prXjpY52RuUN8?g_st=ac",
 };

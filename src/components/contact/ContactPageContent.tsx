@@ -28,9 +28,8 @@ type ContactCard = {
 };
 
 const formattedPhone = `+91 ${school.phoneDisplay.slice(0, 5)} ${school.phoneDisplay.slice(5)}`;
-const mapEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(
-  `${school.name}, ${school.address.line}`,
-)}&output=embed`;
+const mapEmbedUrl =
+  "https://www.google.com/maps?q=Happy+Bachpan+School,+RZJ-101%2FA,+Street+No.+11,+Indra+Park+Palam+Colony,+Raj+Nagar+-1,+Palam,+New+Delhi,+Delhi+110045&output=embed";
 
 function ContactHero() {
   const reduceMotion = useReducedMotion();
