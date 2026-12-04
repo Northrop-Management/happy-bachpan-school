@@ -14,19 +14,19 @@ export const aboutContent: AboutContent = {
   ],
   images: [
     {
-      src: "/images/WhatsApp Image 2026-12-03 at 9.31.05 AM.jpeg",
+      src: "/images/Happy Children’s Classroom Group Photo.png",
       alt: "Happy children in green and yellow school uniforms",
       shape: "blob",
       aspect: "aspect-[4/5]",
     },
     {
-      src: "/images/hero/about-painting-boy.png",
+      src: "/images/IMG_20250813_124503.jpg.jpeg",
       alt: "Children enjoying a creative learning activity",
       shape: "rounded",
       aspect: "aspect-square",
     },
     {
-      src: "/images/hero/about-children-group.png",
+      src: "/images/IMG_20250930_115248.jpg.jpeg",
       alt: "A group of happy children smiling together",
       shape: "rounded",
       aspect: "aspect-[4/3]",

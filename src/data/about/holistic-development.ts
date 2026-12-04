@@ -11,7 +11,7 @@ export const holisticDevelopmentContent = {
       category: "Cognitive Development",
       description:
         "Encouraging curiosity, problem-solving, logical thinking, and independent discovery.",
-      image: "/images/hero/Cheerful Classroom Block Builder.png",
+      image: "/images/IMG_20261120_120902.jpg.jpeg",
       imageAlt: "A child exploring colorful building blocks in the classroom",
       tone: "yellow",
     },
@@ -21,7 +21,7 @@ export const holisticDevelopmentContent = {
       category: "Physical Development",
       description:
         "Building strength, coordination, and healthy habits through active play.",
-      image: "/images/hero/Happy Bachpan Children’s Day Celebration.png",
+      image: "/images/IMG_20261204_094728.jpg.jpeg",
       imageAlt: "Children moving and dancing together during a school celebration",
       tone: "green",
     },

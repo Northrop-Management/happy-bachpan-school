@@ -42,7 +42,7 @@ export default function GalleryPage() {
               Real moments, thoughtfully shared
             </h2>
             <p className="mt-4 text-base leading-7 text-body sm:text-lg sm:leading-8">
-              The images shown are representative website visuals, not verified photographs from Happy Bachpan School.
+              Browse classroom, activity, and celebration moments through school photos and representative visuals.
             </p>
           </header>
 

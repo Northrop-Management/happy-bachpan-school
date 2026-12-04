@@ -15,7 +15,7 @@ export const services: ServiceOffering[] = [
     tone: "mint",
     scene: "care",
     icon: "baby",
-    image: "/images/hero/Playful Classroom Learning With Colorful Toys (1).png",
+    image: "/images/IMG_20261123_120822.jpg.jpeg",
     imageAlt: "Day care at Happy Bachpan",
   },
   {

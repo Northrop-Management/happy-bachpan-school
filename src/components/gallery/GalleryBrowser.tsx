@@ -34,6 +34,18 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
   );
 
   useEffect(() => {
+    function syncCategoryFromHash() {
+      const categoryId = window.location.hash.slice(1);
+      const category = categories.find((item) => item.id === categoryId);
+      if (category) setSelectedCategory(category.id);
+    }
+
+    syncCategoryFromHash();
+    window.addEventListener("hashchange", syncCategoryFromHash);
+    return () => window.removeEventListener("hashchange", syncCategoryFromHash);
+  }, [categories]);
+
+  useEffect(() => {
     const dialog = dialogRef.current;
     if (!dialog) return;
     if (activePhoto && !dialog.open) dialog.showModal();
@@ -75,7 +87,7 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
 
   return (
     <>
-      <div className="flex flex-wrap justify-center gap-2" role="group" aria-label="Filter gallery photos">
+      <div id="celebrations" className="flex flex-wrap justify-center gap-2 scroll-mt-32" role="group" aria-label="Filter gallery photos">
         <FilterButton
           label="All Photos"
           count={photos.length}

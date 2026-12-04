@@ -15,7 +15,7 @@ export function EventCard({ event }: { event: SchoolEvent }) {
         {event.date ? <p className="mt-1 text-sm font-semibold text-primary">{event.date}</p> : null}
         <p className="mt-2 text-sm leading-6 text-body">{event.description}</p>
         <Link href={event.href} className="mt-4 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-primary">
-          View Details
+          Explore Memories
           <ArrowRight className="size-4" aria-hidden />
         </Link>
       </div>

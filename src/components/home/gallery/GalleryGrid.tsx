@@ -20,7 +20,6 @@ function GalleryTile({ item, detailed }: { item: GalleryItem; detailed: boolean 
         imageClassName="motion-safe:transition motion-safe:duration-300 group-hover:scale-[1.03]"
         sizes={item.featured ? "(min-width: 768px) 50vw, 100vw" : "(min-width: 768px) 25vw, 50vw"}
       />
-      <span className="block px-4 py-3 font-heading text-base font-semibold text-navy sm:text-lg">{item.title}</span>
       {detailed ? <span className="block px-4 pb-4 text-sm text-body">{item.caption}</span> : null}
     </>
   );
@@ -51,12 +50,15 @@ export function GalleryGrid({ detailed = false }: { detailed?: boolean }) {
           Gallery images will appear here once they are available.
         </p>
       )}
-      <Modal open={Boolean(active)} title={active?.title ?? "Gallery"} onClose={() => setActiveId(null)}>
+      <Modal open={Boolean(active)} title={active?.title ?? "Gallery"} onClose={() => setActiveId(null)} imageOnly>
         {active ? (
-          <div>
-            <PhotoSlot src={active.image} alt={active.imageAlt} className="aspect-[4/3] w-full rounded-2xl" sizes="80vw" />
-            <p className="mt-4 text-base leading-7 text-body">{active.caption}</p>
-          </div>
+          <PhotoSlot
+            src={active.image}
+            alt={active.imageAlt}
+            className="h-[min(85dvh,60rem)] w-[min(92vw,80rem)]"
+            imageClassName="object-contain"
+            sizes="92vw"
+          />
         ) : null}
       </Modal>
     </>

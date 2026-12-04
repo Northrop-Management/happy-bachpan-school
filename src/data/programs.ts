@@ -11,7 +11,7 @@ export const programs: Program[] = [
     highlights: ["Sensory play", "Songs and rhymes", "Settling-in care"],
     tone: "blush",
     art: "rings",
-    image: "/images/hero/Cheerful Ring-Stacking Playtime.png",
+    image: "/images/IMG_20261204_094809.jpg.jpeg",
     imageAlt: "Toddlers program",
   },
   {
@@ -24,7 +24,7 @@ export const programs: Program[] = [
     highlights: ["Social play", "Stories and music", "Early routines"],
     tone: "butter",
     art: "blocks",
-    image: "/images/hero/Cheerful Preschool Portrait with Toy-Filled Classroom.png",
+    image: "/images/IMG_20260307_103058.jpg.jpeg",
     imageAlt: "Play Group program",
   },
   {
@@ -37,7 +37,7 @@ export const programs: Program[] = [
     highlights: ["Language play", "Early numbers", "Creative making"],
     tone: "sky",
     art: "book",
-    image: "/images/hero/Cheerful Classroom Block Builder.png",
+    image: "/images/IMG_20261204_094728.jpg.jpeg",
     imageAlt: "Pre-Nursery program",
   },
   {
@@ -50,7 +50,7 @@ export const programs: Program[] = [
     highlights: ["Early literacy", "Numeracy play", "Expression"],
     tone: "lilac",
     art: "paint",
-    image: "/images/hero/about-girl.png",
+    image: "/images/IMG_20261204_094522.jpg.jpeg",
     imageAlt: "Nursery program",
   },
   {
@@ -63,7 +63,7 @@ export const programs: Program[] = [
     highlights: ["School readiness", "Collaboration", "Independent habits"],
     tone: "mint",
     art: "abacus",
-    image: "/images/hero/Happy Classroom Coloring Time.png",
+    image: "/images/IMG_20261204_094541.jpg.jpeg",
     imageAlt: "Kindergarten program",
   },
 ];
