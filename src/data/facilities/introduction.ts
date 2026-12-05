@@ -9,7 +9,7 @@ export const learningSpaces: LearningSpacesContent = {
     "From comfortable classrooms to engaging play areas, we aim to make every child's learning journey meaningful and enjoyable.",
   ],
   image: {
-    src: "/images/facilities/Joyful Preschool Learning Circle.png",
+    src: "/images/IMG_20261205_103612.jpg.jpeg",
     alt: "A clean and welcoming preschool classroom at Happy Bachpan School.",
   },
 };

@@ -13,7 +13,7 @@ export const visionMissionContent = {
       "To create a nurturing and joyful environment where every child learns through exploration, meaningful play and personal experiences.",
   },
   image: {
-    src: "/images/IMG_20250813_124503.jpg.jpeg",
+    src: "/images/IMG_20261123_120822.jpg.jpeg",
     alt: "A smiling boy and girl in green and yellow school uniforms enjoying playtime",
     position: "76% center",
   },

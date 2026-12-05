@@ -239,7 +239,7 @@ function ContactEnquiry() {
         >
           <div className="group relative aspect-[4/3] overflow-hidden rounded-[1.75rem]">
             <Image
-              src="/images/hero/Small Steps, Big Dreams.png"
+              src="/images/IMG_20261205_103624.jpg.jpeg"
               alt="A teacher helping a child with an early writing activity."
               fill
               sizes="(min-width: 1024px) 520px, 100vw"

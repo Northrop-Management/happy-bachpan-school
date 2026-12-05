@@ -11,7 +11,7 @@ export const holisticDevelopmentContent = {
       category: "Cognitive Development",
       description:
         "Encouraging curiosity, problem-solving, logical thinking, and independent discovery.",
-      image: "/images/IMG_20261120_120902.jpg.jpeg",
+      image: "/images/Sharing Blocks in a Colorful Classroom.png",
       imageAlt: "A child exploring colorful building blocks in the classroom",
       tone: "yellow",
     },
@@ -21,7 +21,7 @@ export const holisticDevelopmentContent = {
       category: "Physical Development",
       description:
         "Building strength, coordination, and healthy habits through active play.",
-      image: "/images/IMG_20261204_094728.jpg.jpeg",
+      image: "/images/Preschool Hoop-Stepping Adventure.png",
       imageAlt: "Children moving and dancing together during a school celebration",
       tone: "green",
     },
@@ -31,7 +31,7 @@ export const holisticDevelopmentContent = {
       category: "Social Development",
       description:
         "Learning to share, collaborate, communicate, and build meaningful friendships.",
-      image: "/images/hero/Playful Classroom Learning With Colorful Toys (1).png",
+      image: "/images/IMG-20260925-WA0021.jpg.jpeg",
       imageAlt: "Children sharing toys and learning together at a classroom table",
       tone: "yellow",
     },
@@ -41,7 +41,7 @@ export const holisticDevelopmentContent = {
       category: "Emotional Development",
       description:
         "Helping children understand their feelings, develop empathy, and build emotional confidence.",
-      image: "/images/hero/Small Steps, Big Dreams.png",
+      image: "/images/IMG_20261205_103357.jpg.jpeg",
       imageAlt: "A teacher encouraging a child during a classroom activity",
       tone: "green",
     },
@@ -51,7 +51,7 @@ export const holisticDevelopmentContent = {
       category: "Creative Development",
       description:
         "Inspiring imagination and self-expression through art, music, and creative activities.",
-      image: "/images/hero/Happy Bachpan Classroom Crafts.png",
+      image: "/images/IMG_20261205_103624.jpg.jpeg",
       imageAlt: "Children making colorful art and crafts together",
       tone: "yellow",
     },
@@ -61,7 +61,7 @@ export const holisticDevelopmentContent = {
       category: "Language Development",
       description:
         "Developing communication skills through storytelling, conversations, and interactive learning.",
-      image: "/images/hero/Preschool Storytime With Smiles.png",
+      image: "/images/Preschool Math Circle in a Colorful Classroom.png",
       imageAlt: "A teacher reading a picture book to a group of children",
       tone: "green",
     },
