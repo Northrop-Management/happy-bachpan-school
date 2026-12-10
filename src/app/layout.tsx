@@ -30,6 +30,15 @@ export const metadata: Metadata = {
   },
   description: seo.home.description,
   applicationName: siteConfig.name,
+  icons: {
+    icon: [
+      { url: "/favicon.ico", type: "image/x-icon" },
+      { url: "/icon.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
+    ],
+  },
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
