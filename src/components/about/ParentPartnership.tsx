@@ -83,7 +83,7 @@ export function ParentPartnership() {
               alt={parentPartnershipContent.photo.alt}
               fill
               sizes="(min-width: 1280px) 560px, (min-width: 768px) 50vw, 100vw"
-              className="object-cover transition-transform duration-300 motion-safe:group-hover:scale-[1.03]"
+              className="object-cover"
             />
             <div className="absolute right-3 bottom-3 left-3 rounded-xl bg-deep/90 px-3 py-2 text-white sm:right-4 sm:bottom-4 sm:left-4">
               <p className="text-xs font-bold text-sun sm:text-sm">

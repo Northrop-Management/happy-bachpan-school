@@ -13,7 +13,7 @@ export function ProgramCard({ program }: { program: Program }) {
       <div className="flex flex-1 flex-col px-2 pt-3 pb-2 text-center">
         <h3 className="font-heading text-lg font-semibold text-navy">{program.name}</h3>
         <p className="text-sm font-semibold text-body">{program.ageLabel}</p>
-        <p className="mt-2 text-sm leading-6 text-body">{program.summary}</p>
+        <p className="mt-2 hidden text-sm leading-6 text-body sm:block">{program.summary}</p>
         <Link href={`/programs/${program.slug}`} className="mt-auto inline-flex min-h-11 items-center justify-center gap-1 pt-3 text-sm font-semibold text-primary">
           Learn More
           <ArrowRight className="size-4" aria-hidden />

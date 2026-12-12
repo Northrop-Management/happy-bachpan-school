@@ -24,8 +24,8 @@ export function AboutFloatingImage({
       className={cn(
         "absolute z-20 overflow-hidden bg-white ring-[6px] ring-white shadow-[0_12px_28px_rgba(16,45,80,0.16)]",
         position === "left"
-          ? "bottom-[10px] left-0 h-[105px] w-[38%] rounded-[24%_18%_28%_18%] sm:bottom-[18px] sm:h-[145px] sm:w-[35%] tablet:h-[160px] tablet:w-[34%] lg:h-[190px]"
-          : "right-0 bottom-[0] h-[105px] w-[46%] rounded-[22%_25%_20%_25%] sm:bottom-[10px] sm:h-[145px] sm:w-[48%] tablet:h-[160px] tablet:w-[47%] lg:h-[190px]",
+          ? "bottom-[12px] left-0 h-[clamp(96px,32vw,150px)] w-[clamp(54px,18vw,84px)] rounded-[24%_18%_28%_18%] sm:bottom-[18px] sm:h-[145px] sm:w-[35%] tablet:h-[160px] tablet:w-[34%] lg:h-[190px]"
+          : "right-0 bottom-[8px] h-[clamp(100px,30vw,142px)] w-[clamp(75px,22.5vw,106px)] rounded-[22%_25%_20%_25%] sm:bottom-[10px] sm:h-[145px] sm:w-[48%] tablet:h-[160px] tablet:w-[47%] lg:h-[190px]",
       )}
       initial={reduce ? false : { ...animation, opacity: 0 }}
       whileInView={{ opacity: 1, y: 0, scale: 1, rotate: finalRotate }}
@@ -39,7 +39,7 @@ export function AboutFloatingImage({
           alt={image.alt}
           fill
           sizes={position === "left" ? "220px" : "260px"}
-          className="object-cover"
+          className="object-contain sm:object-cover"
         />
       </div>
     </motion.div>

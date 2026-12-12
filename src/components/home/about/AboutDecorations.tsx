@@ -7,7 +7,7 @@ export function AboutDecorations() {
         <path d="M43 12L49 30" stroke="#159447" strokeWidth="7" strokeLinecap="round" />
       </svg>
 
-      <svg className="absolute bottom-[88px] left-[4px] h-[54px] w-[54px] sm:bottom-[118px] tablet:bottom-[150px]" viewBox="0 0 54 54" fill="none">
+      <svg className="absolute bottom-[88px] left-[4px] hidden h-[54px] w-[54px] sm:bottom-[118px] sm:block tablet:bottom-[150px]" viewBox="0 0 54 54" fill="none">
         <path d="M7 40L24 32" stroke="#FFD52E" strokeWidth="7" strokeLinecap="round" />
         <path d="M17 49L31 43" stroke="#FFD52E" strokeWidth="7" strokeLinecap="round" />
         <path d="M2 27L14 25" stroke="#FFD52E" strokeWidth="7" strokeLinecap="round" />

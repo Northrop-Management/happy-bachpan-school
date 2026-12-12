@@ -130,7 +130,7 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
                   width={photo.width}
                   height={photo.height}
                   sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                  className="block h-auto w-full rounded-2xl transition-transform duration-300 group-hover:scale-[1.015]"
+                  className="block h-auto w-full rounded-2xl"
                 />
               </motion.button>
             </li>
@@ -181,24 +181,6 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
                 </span>
                 <button
                   type="button"
-                  onClick={() => movePhoto(-1)}
-                  disabled={filteredPhotos.length < 2}
-                  aria-label="Previous photo"
-                  className="inline-flex size-10 items-center justify-center rounded-full bg-white/10 transition hover:bg-white/20 disabled:opacity-40"
-                >
-                  <ChevronLeft className="size-5" aria-hidden="true" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => movePhoto(1)}
-                  disabled={filteredPhotos.length < 2}
-                  aria-label="Next photo"
-                  className="inline-flex size-10 items-center justify-center rounded-full bg-white/10 transition hover:bg-white/20 disabled:opacity-40"
-                >
-                  <ChevronRight className="size-5" aria-hidden="true" />
-                </button>
-                <button
-                  type="button"
                   onClick={() => setActiveIndex(null)}
                   aria-label="Close photo viewer"
                   className="inline-flex size-10 items-center justify-center rounded-full bg-sun text-navy transition hover:bg-white"
@@ -209,7 +191,7 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
             </header>
 
             <div
-              className="flex min-h-0 flex-1 flex-col items-center justify-center px-3 pb-5 touch-pan-y sm:px-7"
+              className="relative flex min-h-0 flex-1 flex-col items-center justify-center px-3 pb-5 touch-pan-y sm:px-7"
               onClick={(event) => {
                 if (event.target === event.currentTarget) setActiveIndex(null);
               }}
@@ -217,6 +199,15 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
               onTouchEnd={handleTouchEnd}
             >
               <div className="relative h-[70dvh] max-h-[56rem] w-full max-w-6xl">
+                <button
+                  type="button"
+                  onClick={() => movePhoto(-1)}
+                  disabled={filteredPhotos.length < 2}
+                  aria-label="Previous photo"
+                  className="absolute top-1/2 left-2 z-10 inline-flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 transition hover:bg-white/20 disabled:opacity-40 sm:left-4"
+                >
+                  <ChevronLeft className="size-5" aria-hidden="true" />
+                </button>
                 <Image
                   src={activePhoto.image}
                   alt={activePhoto.imageAlt}
@@ -224,6 +215,15 @@ export function GalleryBrowser({ categories, photos }: GalleryBrowserProps) {
                   sizes="100vw"
                   className="object-contain"
                 />
+                <button
+                  type="button"
+                  onClick={() => movePhoto(1)}
+                  disabled={filteredPhotos.length < 2}
+                  aria-label="Next photo"
+                  className="absolute top-1/2 right-2 z-10 inline-flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 transition hover:bg-white/20 disabled:opacity-40 sm:right-4"
+                >
+                  <ChevronRight className="size-5" aria-hidden="true" />
+                </button>
               </div>
             </div>
           </div>

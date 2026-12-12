@@ -42,7 +42,6 @@ export function TuitionProgramCard({
         image={program.image}
         placeholderLabel={`${program.title} photograph placeholder`}
         className="aspect-[16/10] w-full bg-white/50"
-        imageClassName="group-hover:scale-[1.04] motion-reduce:group-hover:scale-100"
         sizes="(min-width: 1024px) 380px, (min-width: 768px) 45vw, 100vw"
       />
       <div className="flex flex-1 flex-col p-5 sm:p-6">

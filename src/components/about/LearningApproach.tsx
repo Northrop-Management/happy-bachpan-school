@@ -41,7 +41,7 @@ function LearningWindow({
           fill
           sizes="(min-width: 1024px) 230px, (min-width: 640px) 230px, calc((100vw - 56px) / 2)"
           style={{ objectPosition: moment.imagePosition }}
-          className="object-cover transition-transform duration-300 motion-safe:group-hover:scale-105"
+          className="object-cover"
         />
       </div>
       <h3 className="mt-3 font-heading text-xl leading-tight font-medium text-deep sm:mt-4 sm:text-2xl">

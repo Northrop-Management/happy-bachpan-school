@@ -31,7 +31,7 @@ export function TuitionImageSlot({
           preload={priority}
           sizes={sizes}
           className={cn(
-            "object-cover transition-transform duration-500 ease-out motion-reduce:transition-none",
+            "object-cover",
             imageClassName,
           )}
         />

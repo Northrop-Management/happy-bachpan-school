@@ -29,7 +29,7 @@ export function Modal({ open, title, onClose, children, imageOnly = false }: Mod
       className={
         imageOnly
           ? "fixed inset-0 m-0 h-dvh w-screen max-h-none max-w-none overflow-hidden border-0 bg-transparent p-0 text-white backdrop:bg-navy/90"
-          : "max-h-[calc(100dvh-2rem)] w-[min(100%-2rem,40rem)] overflow-y-auto rounded-3xl bg-white p-0 text-navy shadow-card backdrop:bg-navy/50"
+          : "fixed inset-0 m-auto max-h-[calc(100dvh-2rem)] w-[min(100%-2rem,40rem)] overflow-y-auto rounded-3xl bg-white p-0 text-navy shadow-card backdrop:bg-navy/50"
       }
     >
       {imageOnly ? (

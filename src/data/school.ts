@@ -9,6 +9,7 @@ export const school: SchoolInfo = {
   tagline: "Play. Learn. Grow.",
   phoneDisplay: "9999331064",
   phoneTel: "+919999331064",
+  email: "happybachpan16@gmail.com",
   address: {
     line: addressLine,
     street:

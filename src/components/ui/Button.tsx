@@ -26,7 +26,7 @@ type NativeButton = Shared &
 function classes(variant: Variant, className?: string, compact = false) {
   return cn(
     cn(
-      "inline-flex items-center justify-center gap-2 rounded-full text-center font-heading font-semibold motion-safe:transition motion-safe:hover:-translate-y-0.5",
+      "inline-flex cursor-pointer items-center justify-center gap-2 rounded-full text-center font-heading font-semibold motion-safe:transition motion-safe:hover:-translate-y-0.5",
       compact
         ? "min-h-10 px-5 text-sm md:min-h-12 md:px-6 md:text-base"
         : "min-h-12 px-6 text-base",

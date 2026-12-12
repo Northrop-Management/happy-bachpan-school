@@ -8,11 +8,12 @@ import { Container } from "@/components/shared/Container";
 import { GalleryBrowser } from "@/components/gallery/GalleryBrowser";
 
 export const metadata: Metadata = pageMetadata(seo.gallery.title, seo.gallery.description, "/gallery");
+const approvedGalleryItems = galleryItems.filter((item) => item.status === "approved");
 
 export default function GalleryPage() {
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-mint py-14 sm:py-16 md:py-20" aria-labelledby="gallery-page-title">
+      <section className="relative isolate overflow-hidden bg-primary py-14 sm:py-16 md:py-20" aria-labelledby="gallery-page-title">
         <Image
           src="/images/hero/Cheerful Rainbow Toy Corner.png"
           alt=""
@@ -25,7 +26,7 @@ export default function GalleryPage() {
         <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-12 z-[2] size-48 rounded-full border-[24px] border-white/60 sm:size-64" />
         <Container className="relative z-10">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-xs font-extrabold tracking-[0.16em] text-sun uppercase">{galleryContent.badge}</p>
+            <p className="text-xs font-extrabold tracking-[0.16em] text-white uppercase">{galleryContent.badge}</p>
             <h1 id="gallery-page-title" className="mt-3 font-heading text-4xl leading-tight font-semibold text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.55)] sm:text-5xl md:text-6xl">
               {galleryContent.title}
             </h1>
@@ -42,12 +43,12 @@ export default function GalleryPage() {
               Real moments, thoughtfully shared
             </h2>
             <p className="mt-4 text-base leading-7 text-body sm:text-lg sm:leading-8">
-              Browse classroom, activity, and celebration moments through school photos and representative visuals.
+              Browse approved classroom, activity, and celebration photos from Happy Bachpan School.
             </p>
           </header>
 
           <div className="mt-8">
-            <GalleryBrowser categories={galleryCategories} photos={galleryItems} />
+            <GalleryBrowser categories={galleryCategories} photos={approvedGalleryItems} />
           </div>
         </Container>
       </section>

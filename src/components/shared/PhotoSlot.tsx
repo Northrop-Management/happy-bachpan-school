@@ -6,6 +6,7 @@ export function PhotoSlot({
   alt,
   className,
   imageClassName,
+  fit = "cover",
   sizes = "(min-width: 1024px) 40vw, 100vw",
   priority = false,
   position = "center",
@@ -14,6 +15,7 @@ export function PhotoSlot({
   alt: string;
   className?: string;
   imageClassName?: string;
+  fit?: "cover" | "contain";
   sizes?: string;
   priority?: boolean;
   position?: "center" | "right";
@@ -27,7 +29,7 @@ export function PhotoSlot({
           fill
           priority={priority}
           sizes={sizes}
-          className={cn("object-cover", position === "right" && "object-[72%_center]", imageClassName)}
+          className={cn(fit === "contain" ? "object-contain" : "object-cover", position === "right" && "object-[72%_center]", imageClassName)}
         />
       ) : null}
     </div>

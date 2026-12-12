@@ -41,7 +41,7 @@ function DevelopmentMilestone({
             alt={milestone.imageAlt}
             fill
             sizes="(min-width: 1024px) 228px, (min-width: 768px) 170px, (min-width: 400px) 140px, 112px"
-            className="object-cover transition-transform duration-300 motion-safe:group-hover:scale-105"
+            className="object-cover"
           />
         </div>
       </div>

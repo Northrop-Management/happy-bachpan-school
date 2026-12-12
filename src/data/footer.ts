@@ -4,7 +4,7 @@ export const footerContent = {
   columns: {
     explore: "Explore",
     programs: "Programs",
-    contact: "Visit",
+    contact: "Contact",
   },
   privacy: { label: "Privacy Policy", href: "/privacy" },
   rights: "All rights reserved.",

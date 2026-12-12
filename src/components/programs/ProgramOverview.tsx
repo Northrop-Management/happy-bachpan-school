@@ -41,7 +41,7 @@ export function ProgramOverview({ data }: { data: ProgramData }) {
                 alt={data.overview.imageAlt}
                 fill
                 sizes="(min-width: 1024px) 540px, 100vw"
-                className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                className="object-cover"
               />
             </div>
           </motion.div>

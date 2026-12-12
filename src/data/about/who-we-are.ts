@@ -24,5 +24,5 @@ export const whoWeAreContent = {
       tone: "mint",
     },
   ],
-  cta: { label: "Discover Our Story", href: "/about" },
+  cta: { label: "Discover Our Story", href: "/gallery" },
 } as const;

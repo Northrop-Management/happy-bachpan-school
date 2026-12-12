@@ -84,7 +84,7 @@ export function WhoWeAre() {
                     alt={moment.alt}
                     fill
                     sizes="(min-width: 1024px) 360px, (min-width: 640px) 30vw, 46vw"
-                    className="object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.04]"
+                    className="object-cover"
                   />
                 </div>
                 <figcaption className={`mt-2 rounded-xl px-3 py-2 text-center font-heading text-sm font-medium sm:mt-3 sm:py-2.5 sm:text-base ${labelTones[moment.tone]}`}>

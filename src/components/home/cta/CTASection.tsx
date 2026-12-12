@@ -15,10 +15,10 @@ export function CTASection() {
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-base text-navy/80 tablet:text-lg">{ctaContent.description}</p>
           <div className="mt-6 grid grid-cols-2 gap-3 sm:flex sm:justify-center">
-            <AdmissionEnquiryButton className="w-full min-w-0 px-2 sm:w-auto sm:px-6" variant="deep">
+            <AdmissionEnquiryButton className="w-full min-w-0 cursor-pointer px-2 sm:w-auto sm:px-6" variant="deep">
               {ctaContent.primaryCta.label}
             </AdmissionEnquiryButton>
-            <Button className="w-full min-w-0 px-2 sm:w-auto sm:px-6" href={ctaContent.secondaryCta.href} variant="light">
+            <Button className="w-full min-w-0 cursor-pointer px-2 sm:w-auto sm:px-6" href={ctaContent.secondaryCta.href} variant="light">
               {ctaContent.secondaryCta.label}
             </Button>
           </div>

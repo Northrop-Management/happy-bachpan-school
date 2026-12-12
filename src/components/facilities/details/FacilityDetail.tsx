@@ -75,7 +75,6 @@ export function FacilityDetail({
               image={facility.image}
               placeholderLabel={`${facility.title} photograph placeholder`}
               className="relative z-10 aspect-[4/3] max-h-[380px] w-full rounded-[1.75rem]"
-              imageClassName="transition-transform duration-500 ease-out group-hover:scale-[1.04] motion-reduce:group-hover:scale-100"
               sizes="(min-width: 1024px) 50vw, 100vw"
             />
           </motion.div>

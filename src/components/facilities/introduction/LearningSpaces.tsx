@@ -32,7 +32,6 @@ export function LearningSpaces() {
             image={learningSpaces.image}
             placeholderLabel="Learning spaces photograph placeholder"
             className="relative z-10 mr-3 h-[300px] rounded-[1.75rem] sm:h-[340px] lg:h-[400px]"
-            imageClassName="transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:group-hover:scale-100"
             sizes="(min-width: 768px) 45vw, 100vw"
           />
           <span

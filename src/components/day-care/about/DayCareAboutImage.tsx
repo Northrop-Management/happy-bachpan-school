@@ -25,7 +25,6 @@ export function DayCareAboutImage() {
           image={dayCareAbout.image}
           placeholderLabel="Day care introduction photograph placeholder"
           className="h-full w-full rounded-[24px]"
-          imageClassName="motion-safe:transition-transform motion-safe:duration-300 group-hover:scale-[1.03]"
           sizes="(min-width: 768px) 45vw, 100vw"
         />
       </div>

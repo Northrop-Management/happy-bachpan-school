@@ -9,7 +9,7 @@ export function AboutMainImage({ image }: { image: AboutImage }) {
 
   return (
     <motion.div
-      className="absolute top-[38px] right-0 left-0 z-10 mx-auto h-[235px] w-[78%] sm:top-[42px] sm:h-[330px] sm:w-[82%] tablet:top-[40px] tablet:h-[360px] tablet:w-[82%] lg:top-[48px] lg:h-[440px]"
+      className="absolute top-0 right-0 left-0 z-10 mx-auto aspect-square w-[92%] max-w-[400px] sm:top-[42px] sm:h-[330px] sm:w-[82%] sm:max-w-none sm:aspect-auto tablet:top-[40px] tablet:h-[360px] tablet:w-[82%] lg:top-[48px] lg:h-[440px]"
       initial={reduce ? false : { opacity: 0, scale: 0.95 }}
       whileInView={{ opacity: 1, scale: 1 }}
       viewport={{ once: true, amount: 0.2 }}
@@ -20,13 +20,13 @@ export function AboutMainImage({ image }: { image: AboutImage }) {
         className="absolute -right-2 -bottom-1 h-full w-full rounded-[44%_56%_48%_52%/38%_40%_60%_62%] bg-sun"
         aria-hidden
       />
-      <div className="relative h-full w-full overflow-hidden rounded-[44%_56%_48%_52%/38%_40%_60%_62%] ring-8 ring-white shadow-[0_18px_38px_rgba(16,45,80,0.12)]">
+      <div className="relative h-full w-full overflow-hidden rounded-[2rem] ring-8 ring-white shadow-[0_18px_38px_rgba(16,45,80,0.12)] sm:rounded-[44%_56%_48%_52%/38%_40%_60%_62%]">
         <Image
           src={image.src}
           alt={image.alt}
           fill
           sizes="(min-width: 64rem) 430px, (min-width: 44rem) 32vw, 78vw"
-          className="object-cover"
+          className="object-contain sm:object-cover"
         />
       </div>
     </motion.div>

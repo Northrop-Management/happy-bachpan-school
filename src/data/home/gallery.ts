@@ -3,7 +3,7 @@ import type { GalleryCategory, GalleryItem } from "@/types/home";
 export const galleryContent = {
   badge: "School Gallery",
   title: "Little Moments, Beautiful Memories",
-  description: "A glimpse of school life through school photos and representative classroom, activity, and celebration visuals.",
+  description: "A glimpse of school life through photos of classroom activities, celebrations, and everyday moments.",
   cta: { label: "View Full Gallery", href: "/gallery" },
 };
 

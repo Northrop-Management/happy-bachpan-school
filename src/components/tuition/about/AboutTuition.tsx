@@ -64,7 +64,6 @@ export function AboutTuition() {
             image={tuitionAbout.image}
             placeholderLabel="Tuition learning photograph placeholder"
             className="relative z-10 mr-3 h-[320px] rounded-[1.75rem] sm:h-[380px] lg:h-[440px]"
-            imageClassName="group-hover:scale-[1.03] motion-reduce:group-hover:scale-100"
             sizes="(min-width: 1024px) 42vw, 100vw"
           />
           <span

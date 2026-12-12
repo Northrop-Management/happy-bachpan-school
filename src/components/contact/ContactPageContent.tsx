@@ -89,7 +89,7 @@ function ContactHero() {
 
 function ContactInformation() {
   const reduceMotion = useReducedMotion();
-  const email = school.email?.trim();
+  const email = school.email.trim();
   const hours = school.hours?.trim() || "Please contact the school for current timings.";
 
   const cards: ContactCard[] = [
@@ -243,7 +243,7 @@ function ContactEnquiry() {
               alt="A teacher helping a child with an early writing activity."
               fill
               sizes="(min-width: 1024px) 520px, 100vw"
-              className="object-cover transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+              className="object-cover"
             />
           </div>
           <p className="mt-6 text-sm font-bold tracking-[0.14em] text-primary">

@@ -1,4 +1,4 @@
-import { MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { school } from "@/data/school";
 import { footerContent } from "@/data/footer";
 
@@ -11,6 +11,12 @@ export function FooterContact() {
           <a href={`tel:${school.phoneTel}`} className="inline-flex items-start gap-2 hover:text-sun">
             <Phone className="mt-0.5 size-4 shrink-0" aria-hidden />
             {school.phoneDisplay}
+          </a>
+        </li>
+        <li>
+          <a href={`mailto:${school.email}`} className="inline-flex items-start gap-2 break-all hover:text-sun">
+            <Mail className="mt-0.5 size-4 shrink-0" aria-hidden />
+            {school.email}
           </a>
         </li>
         <li>
