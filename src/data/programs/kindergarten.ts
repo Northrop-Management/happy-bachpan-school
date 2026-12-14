@@ -16,7 +16,7 @@ export const kindergartenProgramData: ProgramData = {
     tagline: "Ready for School, Ready for the Future.",
     description:
       "Empowering young learners with knowledge, creativity, confidence and essential skills for their next big step.",
-    image: "/images/programs/joyful-preschool-circle-time-white-bg.png",
+    image: "/images/programs/hero-circle-time.webp",
     imageAlt: "Happy Bachpan children and a teacher enjoying circle time.",
     leftDecoration: true,
   },
@@ -27,7 +27,7 @@ export const kindergartenProgramData: ProgramData = {
       "Our Kindergarten Program focuses on strengthening reading, writing, mathematical understanding, communication and logical thinking skills. Interactive activities, practical experiences and collaborative learning encourage children to express their ideas, solve problems and develop positive learning habits.",
       "With an emphasis on school readiness and all-round development, the program aims to build a strong foundation for primary education while preserving the joy and excitement of childhood learning.",
     ],
-    image: "/images/hero/Small Steps, Big Dreams.png",
+    image: "/images/programs/classroom-small-steps-learning.webp",
     imageAlt: "A child writing in a notebook with a teacher nearby.",
     imagePosition: "left",
     background: "white",
@@ -152,7 +152,7 @@ export const kindergartenProgramData: ProgramData = {
         id: "primary-school-readiness",
         title: "Preparing Your Child for Primary School",
         image:
-          "/images/hero/Cheerful Preschool Portrait with Toy-Filled Classroom.png",
+          "/images/programs/classroom-preschool-portrait.webp",
         imageAlt: "A smiling child in a colourful preschool classroom.",
         description:
           "Discover practical ways to help your child develop independence, confidence and essential school readiness skills.",
@@ -161,7 +161,7 @@ export const kindergartenProgramData: ProgramData = {
       {
         id: "reading-and-mathematics",
         title: "Making Reading and Mathematics Fun for Young Learners",
-        image: "/images/hero/Cheerful Classroom Block Builder.png",
+        image: "/images/programs/classroom-block-builder.webp",
         imageAlt: "A child learning through colourful building blocks.",
         description:
           "Explore creative activities that encourage early reading, mathematical understanding and a love for learning.",
@@ -170,7 +170,7 @@ export const kindergartenProgramData: ProgramData = {
       {
         id: "confidence-and-independence",
         title: "Building Confidence and Independence in Children",
-        image: "/images/hero/Happy Classroom Coloring Time.png",
+        image: "/images/programs/classroom-coloring-time.webp",
         imageAlt: "A child completing a creative classroom activity.",
         description:
           "Learn how everyday activities can help children develop confidence, responsibility and independent learning habits.",

@@ -6,7 +6,7 @@ export const learningApproachContent = {
     {
       title: "Play.",
       description: "Learning through joyful play.",
-      image: "/images/IMG_20260307_103058.jpg.jpeg",
+      image: "/images/gallery/classroom-movement-activity.webp",
       imageAlt: "A preschool girl building a colorful ring tower during play",
       imagePosition: "center",
       tone: "yellow",
@@ -14,7 +14,7 @@ export const learningApproachContent = {
     {
       title: "Explore.",
       description: "Discovering the world around us.",
-      image: "/images/Preschool Block-Building Adventure.png",
+      image: "/images/about/approach-block-building.webp",
       imageAlt: "A curious child exploring toys and building blocks in class",
       imagePosition: "center",
       tone: "green",
@@ -22,7 +22,7 @@ export const learningApproachContent = {
     {
       title: "Create.",
       description: "Expressing ideas with imagination.",
-      image: "/images/IMG_20250813_124503.jpg.jpeg",
+      image: "/images/gallery/independence-day-tricolour-art.webp",
       imageAlt: "A child expressing creativity through a classroom art activity",
       imagePosition: "center",
       tone: "yellow",
@@ -30,8 +30,8 @@ export const learningApproachContent = {
     {
       title: "Grow.",
       description: "Building confidence every day.",
-      image: "/images/Smiling Boy with Rangoli Mandala.png",
-      imageAlt: "/images/Proud Little Artist with National Flag Craft.png",
+      image: "/images/about/approach-rangoli-mandala.webp",
+      imageAlt: "/images/about/approach-national-flag-craft.webp",
       imagePosition: "center",
       tone: "green",
     },

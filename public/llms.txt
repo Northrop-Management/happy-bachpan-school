@@ -1,0 +1,33 @@
+# Happy Bachpan School
+
+> A nurturing preschool, play school, day care, and early-learning tuition centre in Raj Nagar, Palam, New Delhi. Tagline: "Play. Learn. Grow."
+
+## Quick Facts
+- **Name:** Happy Bachpan School
+- **Location:** RZJ-101/A, Raj Nagar, Opposite Pillar No. 33, near Palam Metro Station Gate No. 2, New Delhi – 110045, India
+- **Area Served:** Raj Nagar, Palam, Palam Colony, Dwarka, and nearby South-West Delhi neighbourhoods
+- **Phone:** +91 99993 31064 (9999331064)
+- **Email:** happybachpan16@gmail.com
+- **Google Maps:** https://maps.app.goo.gl/soA2prXjpY52RuUN8?g_st=ac
+
+## Preschool Programs
+- [Toddlers Program](/programs/toddlers): Ages 1.5+ Years — sensory play, songs and rhymes, settling-in care, early communication, and motor skills.
+- [Play Group](/programs/play-group): Ages 1.5–2.5 Years — social play, stories, music, and early school routines.
+- [Pre-Nursery](/programs/pre-nursery): Ages 2.5–3 Years — language play, early numbers, and creative making.
+- [Nursery](/programs/nursery): Ages 3–4 Years — early literacy, phonics awareness, foundational numeracy, writing readiness, and expression.
+- [Kindergarten](/programs/kindergarten): Ages 4–6 Years — school readiness, reading, writing, mathematics, logical thinking, and collaboration.
+
+## Additional Services
+- [Day Care](/day-care): Flexible monthly and hourly day care in a safe, hygienic setting with nutritious food, creative activities, rest time, and personal care.
+- [Tuition Classes](/tuition): Academic tuition support from Nursery to Class 5, plus Abacus Classes and Vedic Maths.
+
+## Campus & Facilities
+- [Facilities](/facilities): Fully air-conditioned classrooms, CCTV surveillance, smart learning environment, indoor & outdoor activities, and a safe & hygienic environment.
+
+## Pages
+- [Home](/): Overview of programs, facilities, celebrations, gallery, admissions process, and FAQs.
+- [About Us](/about): School vision, mission, core values, holistic development, learning approach, and parent partnership.
+- [Programs Overview](/programs): Age-wise early learning pathways from 1.5 to 6 years.
+- [School Gallery](/gallery): Classroom, play, celebration, and school-life photographs.
+- [Contact & Admission Enquiry](/contact): Online admission enquiry form with instant email confirmation, campus map, and phone details.
+- [Privacy Policy](/privacy): How enquiry details are handled.

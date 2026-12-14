@@ -21,7 +21,7 @@ export const tuitionPrograms: TuitionProgramsContent = {
         "Academic practice",
       ],
       image: {
-        src: "/images/tution/Bright Classroom Tutoring Moment-2.png",
+        src: "/images/tuition/abacus-tutoring-session.webp",
         alt: "A young student studying with notebooks and books in a bright classroom.",
       },
       theme: "green",
@@ -41,7 +41,7 @@ export const tuitionPrograms: TuitionProgramsContent = {
         "Calculation skills",
       ],
       image: {
-        src: "/images/tution/Cheerful Study Time at Home-1.png",
+        src: "/images/tuition/vedic-maths-practice.webp",
         alt: "A young child learning calculations using a colourful abacus.",
       },
       theme: "yellow",
@@ -61,7 +61,7 @@ export const tuitionPrograms: TuitionProgramsContent = {
         "Speed and accuracy practice",
       ],
       image: {
-        src: "/images/hero/about-girl.png",
+        src: "/images/tuition/academic-support-student.webp",
         alt: "A young student solving mathematical problems with a notebook and pencil.",
       },
       theme: "green",

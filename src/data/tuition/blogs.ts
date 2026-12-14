@@ -10,7 +10,7 @@ export const tuitionBlogs: ProgramRelatedBlogsData = {
       title: "How to Build Good Study Habits in Children",
       description:
         "Discover simple and effective ways to encourage consistent study habits, concentration and independent learning.",
-      image: "/images/hero/about-children-group.png",
+      image: "/images/tuition/tuition-group-learners.webp",
       imageAlt: "A young child studying with a notebook and books.",
       href: null,
     },
@@ -19,7 +19,7 @@ export const tuitionBlogs: ProgramRelatedBlogsData = {
       title: "Benefits of Abacus Learning for Children",
       description:
         "Explore how abacus practice can support children's numerical understanding and mental arithmetic skills.",
-      image: "/images/hero/Small Steps, Big Dreams.png",
+      image: "/images/programs/classroom-small-steps-learning.webp",
       imageAlt: "A colourful abacus with a young learner practising calculations.",
       href: null,
     },
@@ -28,7 +28,7 @@ export const tuitionBlogs: ProgramRelatedBlogsData = {
       title: "Making Mathematics Fun and Easy",
       description:
         "Discover creative activities and practical approaches that make mathematics more enjoyable for children.",
-      image: "/images/tution/Bright Classroom Tutoring Session.png",
+      image: "/images/tuition/classroom-tutoring-session.webp",
       imageAlt:
         "A happy young student practising mathematics with colourful educational materials.",
       href: null,

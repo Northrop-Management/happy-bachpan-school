@@ -11,7 +11,7 @@ export const programs: Program[] = [
     highlights: ["Sensory play", "Songs and rhymes", "Settling-in care"],
     tone: "blush",
     art: "rings",
-    image: "/images/IMG_20261204_094809.jpg.jpeg",
+    image: "/images/gallery/classroom-mindfulness-activity.webp",
     imageAlt: "Toddlers program",
   },
   {
@@ -24,7 +24,7 @@ export const programs: Program[] = [
     highlights: ["Social play", "Stories and music", "Early routines"],
     tone: "butter",
     art: "blocks",
-    image: "/images/IMG_20260307_103058.jpg.jpeg",
+    image: "/images/gallery/classroom-movement-activity.webp",
     imageAlt: "Play Group program",
   },
   {
@@ -37,7 +37,7 @@ export const programs: Program[] = [
     highlights: ["Language play", "Early numbers", "Creative making"],
     tone: "sky",
     art: "book",
-    image: "/images/IMG_20261204_094728.jpg.jpeg",
+    image: "/images/gallery/classroom-circle-time.webp",
     imageAlt: "Pre-Nursery program",
   },
   {
@@ -50,7 +50,7 @@ export const programs: Program[] = [
     highlights: ["Early literacy", "Numeracy play", "Expression"],
     tone: "lilac",
     art: "paint",
-    image: "/images/IMG_20261204_094522.jpg.jpeg",
+    image: "/images/gallery/morning-prayer-assembly.webp",
     imageAlt: "Nursery program",
   },
   {
@@ -63,7 +63,7 @@ export const programs: Program[] = [
     highlights: ["School readiness", "Collaboration", "Independent habits"],
     tone: "mint",
     art: "abacus",
-    image: "/images/IMG_20261204_094541.jpg.jpeg",
+    image: "/images/gallery/school-prayer-assembly.webp",
     imageAlt: "Kindergarten program",
   },
 ];

@@ -14,19 +14,19 @@ export const aboutContent: AboutContent = {
   ],
   images: [
     {
-      src: "/images/Happy Children’s Classroom Group Photo.png",
+      src: "/images/gallery/childrens-day-group-photo.webp",
       alt: "Happy children in green and yellow school uniforms",
       shape: "blob",
       aspect: "aspect-[4/5]",
     },
     {
-      src: "/images/IMG_20250813_124503.jpg.jpeg",
+      src: "/images/gallery/independence-day-tricolour-art.webp",
       alt: "Children enjoying a creative learning activity",
       shape: "rounded",
       aspect: "aspect-square",
     },
     {
-      src: "/images/IMG_20250930_115248.jpg.jpeg",
+      src: "/images/gallery/gandhi-jayanti-role-play.webp",
       alt: "A group of happy children smiling together",
       shape: "rounded",
       aspect: "aspect-[4/3]",

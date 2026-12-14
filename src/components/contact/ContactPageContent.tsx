@@ -46,10 +46,10 @@ function ContactHero() {
         transition={{ duration: reduceMotion ? 0 : 0.75, ease: "easeOut" }}
       >
         <Image
-          src="/images/hero/Playful Classroom Learning With Colorful Toys (1).png"
+          src="/images/programs/classroom-playful-learning-toys.webp"
           alt="Children learning and playing together in a preschool classroom."
           fill
-          priority
+          preload
           sizes="100vw"
           className="object-cover object-center"
         />
@@ -239,7 +239,7 @@ function ContactEnquiry() {
         >
           <div className="group relative aspect-[4/3] overflow-hidden rounded-[1.75rem]">
             <Image
-              src="/images/IMG_20261205_103624.jpg.jpeg"
+              src="/images/gallery/classroom-coloring-together.webp"
               alt="A teacher helping a child with an early writing activity."
               fill
               sizes="(min-width: 1024px) 520px, 100vw"
@@ -274,8 +274,8 @@ function ContactEnquiry() {
             Share a few details so we can understand how to help.
           </p>
           <p className="mt-4 rounded-2xl border border-primary/10 bg-white px-4 py-3 text-sm leading-6 text-body">
-            This form checks your details but does not send them to the school
-            yet. To make sure we receive your enquiry, please call{" "}
+            Submit your enquiry below to receive an instant confirmation email,
+            or call us directly at{" "}
             <a
               className="font-semibold text-primary underline-offset-4 hover:underline"
               href={`tel:${school.phoneTel}`}
@@ -285,7 +285,7 @@ function ContactEnquiry() {
             .
           </p>
           <div className="mt-5">
-            <EnquiryForm />
+            <EnquiryForm source="Contact Page" />
           </div>
         </motion.div>
       </Container>

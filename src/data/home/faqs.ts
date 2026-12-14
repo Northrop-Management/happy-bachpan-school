@@ -40,6 +40,6 @@ export const faqs: FaqItem[] = [
   {
     id: "enquire",
     question: "How do I enquire for admission?",
-    answer: `Call ${school.phoneDisplay} or visit the Contact page. The school confirms enquiries by phone. The online form checks your details in the browser and does not yet send them to an inbox.`,
+    answer: `Submit the online Admission Enquiry form on any page or visit the Contact page to receive an instant email confirmation, or call ${school.phoneDisplay} to speak with the school team directly.`,
   },
 ];

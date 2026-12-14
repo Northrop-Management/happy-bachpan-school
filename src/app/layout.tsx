@@ -39,18 +39,39 @@ export const metadata: Metadata = {
       { url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
     ],
   },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+    : undefined,
   openGraph: {
     type: "website",
     locale: siteConfig.locale,
     siteName: siteConfig.name,
     title: seo.home.title,
     description: seo.home.description,
+    images: [
+      {
+        url: siteConfig.defaultOgImage,
+        width: 1600,
+        height: 731,
+        alt: `${siteConfig.name} — Play. Learn. Grow.`,
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: seo.home.title,
     description: seo.home.description,
+    images: [siteConfig.defaultOgImage],
   },
 };
 

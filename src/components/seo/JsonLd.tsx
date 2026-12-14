@@ -1,10 +1,11 @@
-import { organizationJsonLd } from "@/lib/seo";
+import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
+import { StructuredData } from "@/components/seo/StructuredData";
 
 export function JsonLd() {
   return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd()) }}
-    />
+    <>
+      <StructuredData data={organizationJsonLd()} />
+      <StructuredData data={websiteJsonLd()} />
+    </>
   );
 }

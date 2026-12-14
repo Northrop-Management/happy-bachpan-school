@@ -5,7 +5,7 @@ export const parentPartnershipContent = {
   description:
     "We believe that a child's journey becomes more meaningful when parents and teachers work together. At Happy Bachpan, we build strong relationships with families, creating a supportive environment where children can flourish both at home and at school.",
   photo: {
-    src: "/images/hero/Small Steps, Big Dreams.png",
+    src: "/images/programs/classroom-small-steps-learning.webp",
     alt: "A teacher supporting a child during a classroom activity; temporary parent partnership photo placeholder",
     placeholderLabel: "Parent partnership photo placeholder",
     placeholderHint: "Replace with a Happy Bachpan family meeting photo",

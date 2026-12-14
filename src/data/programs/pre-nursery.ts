@@ -16,7 +16,7 @@ export const preNurseryProgramData: ProgramData = {
     tagline: "Growing Curiosity, Building Confidence.",
     description:
       "A joyful transition towards structured learning, where little minds discover new skills, express their creativity and grow with confidence.",
-    image: "/images/programs/joyful-preschool-circle-time-white-bg.png",
+    image: "/images/programs/hero-circle-time.webp",
     imageAlt: "Happy Bachpan children and a teacher enjoying circle time.",
     leftDecoration: true,
   },
@@ -26,7 +26,7 @@ export const preNurseryProgramData: ProgramData = {
       "The Pre-Nursery Program at Happy Bachpan School provides a joyful transition from early exploration to more structured learning experiences. Designed for children aged 2.5–3 years, the program encourages curiosity, creativity and independence through engaging, age-appropriate activities.",
       "Through interactive games, storytelling, creative expression and hands-on experiences, children are introduced to foundational concepts such as letters, numbers, colours and shapes. The program encourages early communication, social confidence, problem-solving and pre-writing skills, creating a strong foundation for the next stage of learning.",
     ],
-    image: "/images/hero/Happy Classroom Coloring Time.png",
+    image: "/images/programs/classroom-coloring-time.webp",
     imageAlt:
       "A young child in a green and yellow school uniform drawing in the classroom.",
     background: "white",
@@ -145,7 +145,7 @@ export const preNurseryProgramData: ProgramData = {
         id: "pre-nursery-readiness",
         title: "Preparing Your Child for Pre-Nursery",
         image:
-          "/images/hero/Cheerful Preschool Portrait with Toy-Filled Classroom.png",
+          "/images/programs/classroom-preschool-portrait.webp",
         imageAlt: "A smiling child in a preschool classroom.",
         description:
           "Simple ways to help your child transition comfortably into a more structured learning environment.",
@@ -154,7 +154,7 @@ export const preNurseryProgramData: ProgramData = {
       {
         id: "letters-and-numbers",
         title: "Fun Ways to Introduce Letters and Numbers",
-        image: "/images/hero/Cheerful Classroom Block Builder.png",
+        image: "/images/programs/classroom-block-builder.webp",
         imageAlt: "A young child exploring colourful building blocks.",
         description:
           "Discover playful activities that make early literacy and numeracy enjoyable for young children.",
@@ -163,7 +163,7 @@ export const preNurseryProgramData: ProgramData = {
       {
         id: "pre-writing-through-play",
         title: "Developing Pre-Writing Skills Through Play",
-        image: "/images/hero/Small Steps, Big Dreams.png",
+        image: "/images/programs/classroom-small-steps-learning.webp",
         imageAlt: "A child practising early writing with a teacher.",
         description:
           "Explore creative activities that help children develop pencil control, coordination and early writing readiness.",

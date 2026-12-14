@@ -7,7 +7,7 @@ export const facilitiesHero: FacilitiesHeroContent = {
   description:
     "A welcoming environment where every little learner can thrive.",
   image: {
-    src: "/images/facilities/Sunlit Preschool Classroom and Playground.png",
+    src: "/images/facilities/hero-sunlit-campus.webp",
     alt: "Sunny preschool playground and school building.",
   },
   features: [

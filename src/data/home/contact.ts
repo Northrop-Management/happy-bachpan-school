@@ -14,5 +14,5 @@ export function enquiryOptions() {
 
 export const contactIntro = {
   title: "Admission Enquiry",
-  description: `Call ${school.phoneDisplay} or leave your details below. The form checks what you type and does not yet send it to the school.`,
+  description: `Call ${school.phoneDisplay} or submit your details below. You'll receive a confirmation email and our team will follow up shortly.`,
 };

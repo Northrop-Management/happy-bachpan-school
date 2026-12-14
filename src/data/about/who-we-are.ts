@@ -6,19 +6,19 @@ export const whoWeAreContent = {
     "At Happy Bachpan, we believe childhood is a beautiful journey of discovery, creativity, and joyful learning. We create a nurturing environment where every little learner feels loved, confident, and inspired to grow.",
   moments: [
     {
-      src: "/images/IMG_20261205_103330.jpg.jpeg",
+      src: "/images/gallery/classroom-guided-practice.webp",
       alt: "Children learning together through colorful classroom play",
       label: "Learn with Joy",
       tone: "mint",
     },
     {
-      src: "/images/IMG_20261205_103357.jpg.jpeg",
+      src: "/images/gallery/teacher-helping-writing.webp",
       alt: "A teacher sharing a storybook with children in class",
       label: "Grow with Love",
       tone: "butter",
     },
     {
-      src: "/images/IMG_20261205_103612.jpg.jpeg",
+      src: "/images/gallery/guided-coloring-activity.webp",
       alt: "Children creating art together in the classroom",
       label: "Explore with Curiosity",
       tone: "mint",

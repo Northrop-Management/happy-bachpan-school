@@ -7,6 +7,7 @@ export const footerContent = {
     contact: "Contact",
   },
   privacy: { label: "Privacy Policy", href: "/privacy" },
-  rights: "All rights reserved.",
+  organizationSuffix: "by Books & Blocks",
+  rights: "All Rights Reserved.",
   copyrightYear: 2026,
 };

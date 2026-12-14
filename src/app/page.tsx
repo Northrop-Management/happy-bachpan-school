@@ -15,6 +15,9 @@ import { TestimonialsSection } from "@/components/home/testimonials/Testimonials
 import { AdmissionProcess } from "@/components/home/admission/AdmissionProcess";
 import { FAQSection } from "@/components/home/faq/FAQSection";
 import { CTASection } from "@/components/home/cta/CTASection";
+import { StructuredData } from "@/components/seo/StructuredData";
+import { faqs } from "@/data/home/faqs";
+import { faqJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   ...pageMetadata(seo.home.title, seo.home.description, "/"),
@@ -24,6 +27,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <>
+      <StructuredData data={faqJsonLd(faqs)} />
       <HeroSection />
       <SchoolHighlights />
       <AboutSection />

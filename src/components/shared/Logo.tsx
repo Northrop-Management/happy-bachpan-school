@@ -21,10 +21,10 @@ export function Logo({
       aria-label="Happy Bachpan School, home"
     >
       <Image
-        src="/images/branding/happy-bachpan-logo.png"
+        src="/images/branding/happy-bachpan-logo.webp"
         alt=""
-        width={1254}
-        height={1254}
+        width={512}
+        height={512}
         sizes={imageSizes}
         fetchPriority={mobileBranding ? "high" : "auto"}
         className={cn("shrink-0 object-contain", imageSize)}

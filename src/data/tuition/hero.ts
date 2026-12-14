@@ -7,7 +7,7 @@ export const tuitionHero: TuitionHeroContent = {
   description:
     "Building strong academic foundations through guidance, practice and joyful learning.",
   image: {
-    src: "/images/tution/Warm Classroom Learning Circle.png",
+    src: "/images/tuition/hero-learning-circle.webp",
     alt: "Children studying with a teacher in a bright learning environment.",
   },
 };

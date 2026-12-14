@@ -16,7 +16,7 @@ export const dayCareRoutine: DayCareRoutineContent = {
       description:
         "A warm and cheerful start to the day, helping children feel comfortable and welcomed.",
       image: {
-        src: "/images/day-care/ChatGPT Image Dec 2, 2026, 04_34_37 PM-1.png",
+        src: "/images/day-care/routine-arrival-welcome.webp",
         alt: "A child in a green and yellow uniform, carrying a backpack and waving.",
       },
       theme: "green",
@@ -28,7 +28,7 @@ export const dayCareRoutine: DayCareRoutineContent = {
       description:
         "Nutritious food and positive eating habits to keep little learners active and happy.",
       image: {
-        src: "/images/day-care/Cheerful Boy Enjoying a Colorful Fruit Snack-1.png",
+        src: "/images/day-care/routine-healthy-meals.webp",
         alt: "A young child enjoying a healthy meal.",
       },
       theme: "yellow",
@@ -40,7 +40,7 @@ export const dayCareRoutine: DayCareRoutineContent = {
       description:
         "Painting, drawing and creative exploration that encourage imagination and self-expression.",
       image: {
-        src: "/images/day-care/Happy Child’s Rainbow Drawing-2.png",
+        src: "/images/day-care/routine-creative-activities.webp",
         alt: "A child painting a colourful picture on an easel.",
       },
       theme: "green",
@@ -52,7 +52,7 @@ export const dayCareRoutine: DayCareRoutineContent = {
       description:
         "Joyful moments with toys, games and friends that encourage curiosity and social interaction.",
       image: {
-        src: "/images/day-care/Happy Children Building a Colorful Block Tower-4.png",
+        src: "/images/day-care/routine-free-play.webp",
         alt: "A happy child playing with colourful building blocks.",
       },
       theme: "yellow",
@@ -64,7 +64,7 @@ export const dayCareRoutine: DayCareRoutineContent = {
       description:
         "A comfortable and peaceful space for children to relax and recharge.",
       image: {
-        src: "/images/day-care/Sleeping Cartoon Boy on Starry Blanket-3.png",
+        src: "/images/day-care/routine-nap-time.webp",
         alt: "A child sleeping peacefully in a small bed beside a teddy bear.",
       },
       theme: "green",
@@ -76,7 +76,7 @@ export const dayCareRoutine: DayCareRoutineContent = {
       description:
         "Engaging stories, puzzles and playful activities that support early learning.",
       image: {
-        src: "/images/day-care/Teacher and Child Shape Puzzle Activity-5.png",
+        src: "/images/day-care/routine-learning-activities.webp",
         alt: "A young child sitting comfortably and reading a picture book.",
       },
       theme: "yellow",
@@ -88,7 +88,7 @@ export const dayCareRoutine: DayCareRoutineContent = {
       description:
         "Fun movement activities and playful experiences that encourage active exploration.",
       image: {
-        src: "/images/day-care/ChatGPT Image Dec 2, 2026, 04_34_38 PM-2.png",
+        src: "/images/day-care/routine-indoor-outdoor-play.webp",
         alt: "A cheerful child playing with a ball in a play area.",
       },
       theme: "green",
@@ -100,7 +100,7 @@ export const dayCareRoutine: DayCareRoutineContent = {
       description:
         "Ending the day with happy memories and a cheerful goodbye.",
       image: {
-        src: "/images/day-care/Cheerful Boy with Green Backpack-6.png",
+        src: "/images/day-care/routine-pickup-goodbye.webp",
         alt: "A smiling child carrying a backpack and waving goodbye.",
       },
       theme: "yellow",

@@ -15,7 +15,7 @@ export const services: ServiceOffering[] = [
     tone: "mint",
     scene: "care",
     icon: "baby",
-    image: "/images/IMG_20261123_120822.jpg.jpeg",
+    image: "/images/gallery/teacher-child-learning-together.webp",
     imageAlt: "Day care at Happy Bachpan",
   },
   {
@@ -31,7 +31,7 @@ export const services: ServiceOffering[] = [
     tone: "butter",
     scene: "book",
     icon: "calculator",
-    image: "/images/hero/Small Steps, Big Dreams.png",
+    image: "/images/programs/classroom-small-steps-learning.webp",
     imageAlt: "Tuition class at Happy Bachpan",
   },
 ];

@@ -38,7 +38,7 @@ export function Footer() {
       <div className="border-t border-white/15">
         <Container className="flex flex-col items-center gap-1 py-4 text-center text-sm text-white/70">
           <p>
-            © {footerContent.copyrightYear} {school.name}. {footerContent.rights}
+            © {footerContent.copyrightYear} {school.name} {footerContent.organizationSuffix}. {footerContent.rights}
           </p>
           <p>
             Design and developed by{" "}

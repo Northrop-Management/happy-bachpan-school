@@ -17,7 +17,7 @@ export const events: SchoolEvent[] = [
     href: "/gallery",
     scene: "festival",
     tone: "butter",
-    image: "/images/IMG_20250929_112829.jpg.jpeg",
+    image: "/images/gallery/dussehra-celebration.webp",
     imageAlt: "Dussehra celebration",
   },
   {
@@ -29,7 +29,7 @@ export const events: SchoolEvent[] = [
     href: "/gallery",
     scene: "celebration",
     tone: "blush",
-    image: "/images/WhatsApp Image 2026-12-03 at 9.31.06 AM.jpeg",
+    image: "/images/events/childrens-day-celebration.webp",
     imageAlt: "Children's Day",
   },
   {
@@ -41,7 +41,7 @@ export const events: SchoolEvent[] = [
     href: "/gallery",
     scene: "celebration",
     tone: "mint",
-    image: "/images/file_00000000a6ec8243a804e69e13804498.png",
+    image: "/images/gallery/christmas-celebration.webp",
     imageAlt: "Christmas celebration",
   },
 ];

@@ -6,9 +6,10 @@ export function HeroVisual() {
     <div className="absolute inset-0">
       <div className="absolute inset-0 bg-cream tablet:hidden">
         <Image
-          src="/images/hero/Happy Preschool Playtime with Rainbow Toys.png"
-          alt=""
+          src="/images/home/hero-mobile-preschool-playtime.webp"
+          alt={heroContent.imageAlt}
           fill
+          preload
           fetchPriority="high"
           sizes="100vw"
           className="object-cover object-[center_4%] min-[626px]:object-[center_20%]"
@@ -19,6 +20,7 @@ export function HeroVisual() {
           src={heroContent.image}
           alt={heroContent.imageAlt}
           fill
+          preload
           fetchPriority="high"
           sizes="100vw"
           className="object-cover object-[78%_center] lg:object-center"

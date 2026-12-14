@@ -16,7 +16,7 @@ export const nurseryProgramData: ProgramData = {
     tagline: "Little Learners, Big Discoveries.",
     description:
       "Building strong foundations through joyful learning, creative exploration and meaningful experiences.",
-    image: "/images/programs/joyful-preschool-circle-time-white-bg.png",
+    image: "/images/programs/hero-circle-time.webp",
     imageAlt: "Happy Bachpan children and a teacher enjoying circle time.",
     leftDecoration: true,
   },
@@ -27,7 +27,7 @@ export const nurseryProgramData: ProgramData = {
       "Our Nursery Program introduces foundational literacy, numeracy, language development and writing readiness through interactive activities, storytelling, creative arts and hands-on exploration. Children are encouraged to think independently, communicate effectively and develop positive relationships while enjoying their learning journey.",
       "The program supports a gradual transition towards more structured learning while maintaining the joy, curiosity and creativity that make early childhood special.",
     ],
-    image: "/images/hero/Happy Classroom Coloring Time.png",
+    image: "/images/programs/classroom-coloring-time.webp",
     imageAlt:
       "A child in a green-and-yellow uniform drawing in a classroom.",
     background: "white",
@@ -146,7 +146,7 @@ export const nurseryProgramData: ProgramData = {
         id: "nursery-school-preparation",
         title: "Preparing Your Child for Nursery School",
         image:
-          "/images/hero/Cheerful Preschool Portrait with Toy-Filled Classroom.png",
+          "/images/programs/classroom-preschool-portrait.webp",
         imageAlt: "A smiling child in a colourful preschool classroom.",
         description:
           "Discover simple ways to help your child develop confidence and adapt comfortably to nursery school.",
@@ -155,7 +155,7 @@ export const nurseryProgramData: ProgramData = {
       {
         id: "early-literacy-numeracy",
         title: "Making Early Literacy and Numeracy Fun",
-        image: "/images/hero/Cheerful Classroom Block Builder.png",
+        image: "/images/programs/classroom-block-builder.webp",
         imageAlt: "A child playing with colourful building blocks.",
         description:
           "Explore creative ways to introduce letters, numbers and foundational concepts through everyday activities.",
@@ -164,7 +164,7 @@ export const nurseryProgramData: ProgramData = {
       {
         id: "creativity-confidence",
         title: "Building Creativity and Confidence in Young Learners",
-        image: "/images/hero/Happy Bachpan Classroom Crafts.png",
+        image: "/images/programs/classroom-arts-and-crafts.webp",
         imageAlt: "Children making paper crafts together in a classroom.",
         description:
           "Learn how art, storytelling and hands-on activities encourage imagination, self-expression and independent thinking.",

@@ -16,7 +16,7 @@ export const toddlersProgramData: ProgramData = {
     tagline: "Little Steps, Wonderful Discoveries.",
     description:
       "A gentle beginning filled with playful exploration, joyful experiences and nurturing care.",
-    image: "/images/programs/joyful-preschool-circle-time-white-bg.png",
+    image: "/images/programs/hero-circle-time.webp",
     imageAlt: "Young children and a teacher enjoying circle time together.",
     leftDecoration: true,
   },
@@ -26,7 +26,7 @@ export const toddlersProgramData: ProgramData = {
       "The Toddlers Program at Happy Bachpan School introduces little ones to a joyful world of exploration and discovery. Designed for children aged 1.5 years and above, the program encourages early learning through sensory experiences, playful activities and nurturing interactions.",
       "In a warm and caring environment, children are encouraged to explore their surroundings, express themselves and gradually develop confidence, independence and essential early-life skills at their own pace.",
     ],
-    image: "/images/hero/Playful Classroom Learning With Colorful Toys (1).png",
+    image: "/images/programs/classroom-playful-learning-toys.webp",
     imageAlt: "Young children exploring colourful stacking toys with a teacher.",
   },
   curriculum: {
@@ -133,7 +133,7 @@ export const toddlersProgramData: ProgramData = {
       {
         id: "sensory-play",
         title: "Why Sensory Play Matters for Toddlers",
-        image: "/images/hero/Cheerful Ring-Stacking Playtime.png",
+        image: "/images/programs/classroom-ring-stacking.webp",
         imageAlt: "A toddler exploring colourful stacking rings.",
         description:
           "Discover how sensory activities support early childhood development.",
@@ -142,7 +142,7 @@ export const toddlersProgramData: ProgramData = {
       {
         id: "preschool-preparation",
         title: "Preparing Your Toddler for Preschool",
-        image: "/images/hero/Small Steps, Big Dreams.png",
+        image: "/images/programs/classroom-small-steps-learning.webp",
         imageAlt: "A child learning with a teacher in a welcoming classroom.",
         description:
           "Simple ways to make your child's first learning experience comfortable and joyful.",
@@ -151,7 +151,7 @@ export const toddlersProgramData: ProgramData = {
       {
         id: "everyday-play",
         title: "Building Confidence Through Everyday Play",
-        image: "/images/hero/Cheerful Classroom Block Builder.png",
+        image: "/images/programs/classroom-block-builder.webp",
         imageAlt: "A young child playing with colourful building blocks.",
         description:
           "Explore how playful experiences encourage curiosity and confidence.",

@@ -14,7 +14,7 @@ export function FloatingActions() {
         title="Call"
         className="inline-flex size-14 cursor-pointer items-center justify-center rounded-full bg-sun text-navy shadow-card transition-transform hover:scale-105"
       >
-        <Phone className="size-5" aria-hidden />
+        <Phone className="size-7" aria-hidden />
       </a>
       <a
         href={whatsappUrl}
@@ -24,7 +24,7 @@ export function FloatingActions() {
         title="WhatsApp"
         className="inline-flex size-14 cursor-pointer items-center justify-center rounded-full bg-[#25d366] text-navy shadow-card transition-transform hover:scale-105"
       >
-        <svg viewBox="0 0 24 24" fill="none" className="size-6" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" className="size-8" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
           <path
             d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z"
             strokeLinecap="round"

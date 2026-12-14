@@ -5,7 +5,7 @@ export const whyChooseUs = {
   title: "Care, play, and learning in one happy place",
   description:
     "Families choose Happy Bachpan for a warm classroom, attentive teachers, and a day built around children.",
-  image: "/images/Happy Children’s Classroom Group Photo.png",
+  image: "/images/gallery/childrens-day-group-photo.webp",
   imageAlt: "Children and teachers at Happy Bachpan",
   reasons: [
     {

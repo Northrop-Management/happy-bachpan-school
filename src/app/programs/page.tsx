@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { seo } from "@/data/seo";
-import { pageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
+import { StructuredData } from "@/components/seo/StructuredData";
 import { sectionSpacing } from "@/lib/utils";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Container } from "@/components/shared/Container";
@@ -11,6 +12,12 @@ export const metadata: Metadata = pageMetadata(seo.programs.title, seo.programs.
 export default function ProgramsPage() {
   return (
     <>
+      <StructuredData
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Programs", path: "/programs" },
+        ])}
+      />
       <PageHeader
         eyebrow="Our Programs"
         title="Learning Journeys for Every Age"

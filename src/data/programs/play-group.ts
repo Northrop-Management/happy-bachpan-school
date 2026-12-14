@@ -16,7 +16,7 @@ export const playGroupProgramData: ProgramData = {
     tagline: "A World of Playful Possibilities.",
     description:
       "A joyful space for little minds to explore, discover, express themselves and build their first friendships.",
-    image: "/images/programs/joyful-preschool-circle-time-white-bg.png",
+    image: "/images/programs/hero-circle-time.webp",
     imageAlt: "Children and a teacher enjoying circle time at preschool.",
     leftDecoration: true,
   },
@@ -26,7 +26,7 @@ export const playGroupProgramData: ProgramData = {
       "The Play Group Program at Happy Bachpan School introduces young children to the excitement of learning through play, exploration and meaningful interactions. Designed for children aged 1.5–2.5 years, the program encourages curiosity, creativity and confidence in a warm and nurturing environment.",
       "Through engaging activities, storytelling, music and group play, children are encouraged to develop early communication, social interaction and motor skills. Every experience helps little learners discover the world around them while gradually becoming more independent and comfortable in a classroom setting.",
     ],
-    image: "/images/hero/Playful Classroom Learning With Colorful Toys (1).png",
+    image: "/images/programs/classroom-playful-learning-toys.webp",
     imageAlt: "Children exploring colourful educational toys with a teacher.",
     background: "white",
   },
@@ -142,7 +142,7 @@ export const playGroupProgramData: ProgramData = {
       {
         id: "play-based-learning",
         title: "Why Play-Based Learning Matters",
-        image: "/images/hero/Cheerful Classroom Block Builder.png",
+        image: "/images/programs/classroom-block-builder.webp",
         imageAlt: "A young child playing with colourful building blocks.",
         description:
           "Discover how everyday play supports creativity, curiosity and early childhood development.",
@@ -151,7 +151,7 @@ export const playGroupProgramData: ProgramData = {
       {
         id: "first-friendships",
         title: "Helping Your Child Build Their First Friendships",
-        image: "/images/hero/Preschool Storytime With Smiles.png",
+        image: "/images/programs/classroom-storytime-smiles.webp",
         imageAlt: "Children sharing a story with their teacher.",
         description:
           "Explore simple ways to encourage sharing, communication and positive social interactions.",
@@ -160,7 +160,7 @@ export const playGroupProgramData: ProgramData = {
       {
         id: "fun-learning-activities",
         title: "Fun Learning Activities for Young Children",
-        image: "/images/hero/Happy Bachpan Classroom Crafts.png",
+        image: "/images/programs/classroom-arts-and-crafts.webp",
         imageAlt: "Children taking part in a creative classroom activity.",
         description:
           "Discover enjoyable activities that encourage exploration, creativity and early learning.",

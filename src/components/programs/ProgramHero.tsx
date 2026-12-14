@@ -7,7 +7,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { Container } from "@/components/shared/Container";
 import type { ProgramData } from "@/types/program";
 
-const mobileHeroImage = "/images/programs/cheerful-classroom-circle-mobile.webp";
+const mobileHeroImage = "/images/programs/hero-circle-time-mobile.webp";
 
 export function ProgramHero({ data }: { data: ProgramData }) {
   const reduceMotion = useReducedMotion();

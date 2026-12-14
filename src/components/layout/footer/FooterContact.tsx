@@ -31,7 +31,7 @@ export function FooterContact() {
             target="_blank"
             rel="noreferrer"
             aria-label="Open Happy Bachpan School on Instagram"
-            className="inline-flex size-9 cursor-pointer items-center justify-center rounded-full text-white transition-colors hover:bg-white/10 hover:text-sun"
+            className="ml-4 inline-flex size-9 cursor-pointer items-center justify-center rounded-full text-white transition-colors hover:bg-white/10 hover:text-sun"
           >
             <svg
               viewBox="0 0 24 24"

@@ -9,6 +9,7 @@ type AdmissionEnquiryButtonProps = {
   variant?: "primary" | "secondary" | "deep" | "light";
   compact?: boolean;
   showArrow?: boolean;
+  program?: string;
   onClick?: () => void;
 };
 
@@ -18,6 +19,7 @@ export function AdmissionEnquiryButton({
   variant,
   compact,
   showArrow,
+  program,
   onClick,
 }: AdmissionEnquiryButtonProps) {
   const openDialog = useAdmissionEnquiryDialog();
@@ -30,7 +32,7 @@ export function AdmissionEnquiryButton({
       compact={compact}
       showArrow={showArrow}
       onClick={() => {
-        openDialog();
+        openDialog(program);
         onClick?.();
       }}
     >

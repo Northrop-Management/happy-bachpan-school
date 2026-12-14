@@ -5,7 +5,7 @@ export const dayCareHero: DayCareHeroContent = {
   heading: "A Home Away From Home",
   description: "A little world of love, care, comfort and joyful discoveries.",
   image: {
-    src: "/images/day-care/Warm Preschool Learning Circle.png",
+    src: "/images/day-care/hero-learning-circle.webp",
     alt: "",
   },
 };

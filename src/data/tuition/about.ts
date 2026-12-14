@@ -11,7 +11,7 @@ export const tuitionAbout: TuitionAboutContent = {
   note:
     "These learning highlights are proposed. Please confirm that they reflect the school's current teaching approach before publishing.",
   image: {
-    src:"/images/tution/Bright Classroom Tutoring Session.png",
+    src:"/images/tuition/classroom-tutoring-session.webp",
     alt: "A teacher helping a young student with academic work.",
   },
   highlights: [

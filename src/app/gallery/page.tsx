@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { galleryCategories, galleryContent, galleryItems } from "@/data/home/gallery";
 import { seo } from "@/data/seo";
-import { pageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
+import { StructuredData } from "@/components/seo/StructuredData";
 import { sectionSpacing } from "@/lib/utils";
 import { Container } from "@/components/shared/Container";
 import { GalleryBrowser } from "@/components/gallery/GalleryBrowser";
@@ -13,10 +14,16 @@ const approvedGalleryItems = galleryItems.filter((item) => item.status === "appr
 export default function GalleryPage() {
   return (
     <>
+      <StructuredData
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Gallery", path: "/gallery" },
+        ])}
+      />
       <section className="relative isolate overflow-hidden bg-primary py-14 sm:py-16 md:py-20" aria-labelledby="gallery-page-title">
         <Image
-          src="/images/hero/Cheerful Rainbow Toy Corner.png"
-          alt=""
+          src="/images/gallery/hero-rainbow-toy-corner.webp"
+          alt="Colorful rainbow toy corner at Happy Bachpan School"
           fill
           preload
           sizes="100vw"

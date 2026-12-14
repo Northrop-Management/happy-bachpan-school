@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { seo } from "@/data/seo";
-import { pageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
+import { StructuredData } from "@/components/seo/StructuredData";
 import { AboutHero } from "@/components/about/AboutHero";
 import { WhoWeAre } from "@/components/about/WhoWeAre";
 import { VisionMission } from "@/components/about/VisionMission";
@@ -16,6 +17,12 @@ export const metadata: Metadata = pageMetadata(seo.about.title, seo.about.descri
 export default function AboutPage() {
   return (
     <>
+      <StructuredData
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "About Us", path: "/about" },
+        ])}
+      />
       <AboutHero />
       <WhoWeAre />
       <VisionMission />

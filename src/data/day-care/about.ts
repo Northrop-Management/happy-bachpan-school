@@ -6,7 +6,7 @@ export const dayCareAbout: DayCareAboutContent = {
   description:
     "A caring and comfortable environment where your child can play, learn and grow, even when you're away.",
   image: {
-    src: "/images/Happy Children’s Classroom Group Photo.png",
+    src: "/images/gallery/childrens-day-group-photo.webp",
     alt: "",
   },
   features: [

@@ -20,7 +20,7 @@ export const facilitiesContent: FacilitiesContent = {
         "Child-friendly classroom setting",
       ],
       image: {
-        src: "/images/facilities/Bright Green and Yellow Preschool Classroom-1.png",
+        src: "/images/facilities/ac-classroom.webp",
         alt: "A bright preschool classroom with child-friendly furniture and learning materials.",
       },
       theme: "green",
@@ -38,7 +38,7 @@ export const facilitiesContent: FacilitiesContent = {
         "Support for school security practices",
       ],
       image: {
-        src: "/images/facilities/School Corridor Security Camera.png",
+        src: "/images/facilities/cctv-corridor.webp",
         alt: "A CCTV camera installed inside a clean school classroom or common area.",
       },
       theme: "yellow",
@@ -56,7 +56,7 @@ export const facilitiesContent: FacilitiesContent = {
         "Hands-on exploration",
       ],
       image: {
-        src: "/images/facilities/Cheerful Study Time at Home-1.png",
+        src: "/images/facilities/smart-learning-space.webp",
         alt: "Children exploring educational toys and learning materials with a teacher.",
       },
       theme: "green",
@@ -74,7 +74,7 @@ export const facilitiesContent: FacilitiesContent = {
         "Opportunities for social interaction",
       ],
       image: {
-        src: "/images/facilities/Indoor and Outdoor Playground Fun.png",
+        src: "/images/facilities/indoor-outdoor-playground.webp",
         alt: "Children enjoying indoor games or playing in an outdoor school play area.",
       },
       theme: "yellow",
@@ -92,7 +92,7 @@ export const facilitiesContent: FacilitiesContent = {
         "Everyday care and wellbeing",
       ],
       image: {
-        src: "/images/facilities/Bright, Hygienic Kindergarten Classroom.png",
+        src: "/images/facilities/hygienic-kindergarten-classroom.webp",
         alt: "A clean and organized preschool classroom or child-friendly hygiene area.",
       },
       theme: "green",
