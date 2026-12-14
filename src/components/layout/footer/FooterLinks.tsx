@@ -16,11 +16,6 @@ export function FooterLinks() {
             </Link>
           </li>
         ))}
-        <li>
-          <Link href={footerContent.privacy.href} className="text-sm text-white/80 hover:text-sun">
-            {footerContent.privacy.label}
-          </Link>
-        </li>
       </ul>
     </div>
   );

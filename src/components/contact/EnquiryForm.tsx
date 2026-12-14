@@ -84,7 +84,7 @@ export function EnquiryForm() {
             {...register("program")}
             aria-invalid={Boolean(errors.program)}
             aria-describedby={errors.program ? "program-error" : undefined}
-            className="mt-1 min-h-12 w-full rounded-2xl border border-mint bg-cream px-4 font-normal text-navy"
+            className="mt-1 min-h-12 w-full cursor-pointer rounded-2xl border border-mint bg-cream px-4 font-normal text-navy"
           >
             <option value="" disabled>
               Choose a program
@@ -112,7 +112,7 @@ export function EnquiryForm() {
         />
         {errors.message ? <span className="mt-1 block font-medium text-pink">{errors.message.message}</span> : null}
       </label>
-      <button type="submit" className="mt-5 inline-flex min-h-12 items-center rounded-full bg-sun px-6 font-heading font-semibold text-navy">
+      <button type="submit" className="mt-5 inline-flex min-h-12 cursor-pointer items-center rounded-full bg-sun px-6 font-heading font-semibold text-navy">
         Check my details
       </button>
       {checked ? (

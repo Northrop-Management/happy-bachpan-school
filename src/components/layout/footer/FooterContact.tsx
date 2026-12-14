@@ -25,6 +25,28 @@ export function FooterContact() {
             <span>{school.address.line}</span>
           </a>
         </li>
+        <li>
+          <a
+            href="https://www.instagram.com/reel/DfueNtSh7EN/?cnvx=MTNsZmk0NmU3MGVvbw=="
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Open Happy Bachpan School on Instagram"
+            className="inline-flex size-9 cursor-pointer items-center justify-center rounded-full text-white transition-colors hover:bg-white/10 hover:text-sun"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              className="size-5"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              aria-hidden="true"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="0.75" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+        </li>
       </ul>
     </div>
   );
